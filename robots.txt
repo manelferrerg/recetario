@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manelferrerg.github.io/recetario/sitemap.xml

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc4f8b"/><stop offset="1" stop-color="#a82c62"/></linearGradient>
+    <linearGradient id="gorro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6e6ee"/></linearGradient>
+  </defs>
+  <rect width="180" height="180" fill="url(#fondo)"/>
+  <circle cx="90" cy="98" r="76" fill="#ffffff" opacity=".09"/>
+  <g transform="translate(0 -5)">
+  <!-- cara -->
+  <circle cx="57" cy="110" r="7.500" fill="#f3c19d"/><circle cx="123" cy="110" r="7.500" fill="#f3c19d"/>
+  <path d="M57 92h66v16c0 20-14 34-33 34s-33-14-33-34z" fill="#ffd9bd"/>
+  <circle cx="69" cy="119" r="6.500" fill="#f98a66" opacity=".55"/><circle cx="111" cy="119" r="6.500" fill="#f98a66" opacity=".55"/>
+  <circle cx="77.500" cy="108" r="4.600" fill="#1c1216"/><circle cx="102.500" cy="108" r="4.600" fill="#1c1216"/>
+  <path d="M77 122c5 7.500 21 7.500 26 0" fill="none" stroke="#1c1216" stroke-width="4.600" stroke-linecap="round"/>
+  <!-- gorro -->
+  <path d="M55 96V73a22.500 22.500 0 1 1 9.500-40.500 29 29 0 0 1 51 0A22.500 22.500 0 1 1 125 73v23z" fill="url(#gorro)"/>
+  <path d="M75 60v18M90 56v22M105 60v18" stroke="#e7c9d7" stroke-width="3.500" stroke-linecap="round" fill="none"/>
+  <rect x="52" y="82" width="76" height="17" rx="6" fill="#ffffff"/>
+  <rect x="52" y="93" width="76" height="6" rx="3" fill="#ecd3df"/>
+  </g>
+  <!-- pajarita -->
+  <g>
+    <path d="M89 150c-6-13-23-22-33-18s-7 19 4 23 21 2 29-5z" fill="#f98a66"/>
+    <path d="M91 150c6-13 23-22 33-18s7 19-4 23-21 2-29-5z" fill="#f98a66"/>
+    <path d="M89 152c-9-1-19 3-20 11s8 10 13 6 7-10 7-17z" fill="#a6c86c"/>
+    <path d="M91 152c9-1 19 3 20 11s-8 10-13 6-7-10-7-17z" fill="#a6c86c"/>
+    <path d="M82 146c-5-7-14-12-19-10 M98 146c5-7 14-12 19-10" fill="none" stroke="#ffd2c2" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
+    <rect x="86.500" y="138" width="7" height="27" rx="3.500" fill="#1c1216"/>
+  </g>
+</svg>

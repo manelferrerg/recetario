@@ -1,0 +1,90 @@
+{
+  "slug": "hummus-de-calabaza",
+  "nombre": "Hummus de calabaza asada",
+  "categoria": "aperitivos",
+  "subcategoria": "para-untar",
+  "resumen": "Crema de garbanzos con calabaza asada, tahini y comino. Gana de un día para otro.",
+  "principal": "calabaza",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de un cuenco de hummus de calabaza con aceite, pimentón y garbanzos por encima" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "de aperitivo, un cuenco de unos 700 g" },
+  "tiempo": { "total": 55, "trabajo": 20 },
+  "dificultad": "facil",
+  "estado": "por-probar",
+  "temporada": [9, 10, 11, 12, 1, 2],
+  "vispera": true,
+  "sinGluten": true,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "La víspera, si puedes", "que": "Hecho el día antes sabe mejor. Sácalo de la nevera 20 minutos antes de servir." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "sesamo", "por": "tahini, que es crema de sésamo" }
+    ],
+    "trazas": [
+      { "id": "gluten", "por": "especias molidas, garbanzos de bote y tahini; y el pan con que lo sirvas" },
+      { "id": "frutos-de-cascara", "por": "bote de tahini" },
+      { "id": "cacahuetes", "por": "bote de tahini" },
+      { "id": "sulfitos", "por": "algunos botes de garbanzos los llevan como conservante" }
+    ],
+    "otras": [
+      { "que": "Garbanzos", "por": "la alergia a las legumbres es frecuente; quien reacciona a las lentejas puede hacerlo también a los garbanzos" },
+      { "que": "Calabaza", "por": "puede dar reacción a quien tiene alergia al melón o al pepino" }
+    ],
+    "noConviene": ["Alergia al sésamo", "Alergia a los garbanzos, las lentejas u otras legumbres"],
+    "cambios": [
+      { "si": "No tomas sésamo", "cambia": "Quita el tahini y añade 2 cucharadas más de aceite de oliva.", "ojo": "No lo cambies por crema de cacahuete o de almendra: meterías otro alérgeno." },
+      { "si": "No tomas gluten", "cambia": "Sírvelo con palitos de zanahoria, pepino o pan sin gluten.", "ojo": "El palito de apio es otro de los 14 alérgenos." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Ajo asado", "texto": "Usa el ajo el mismo día que lo asas. No guardes ajo en aceite a temperatura ambiente: hay riesgo de botulismo." },
+    { "titulo": "Fuera de la nevera, dos horas como mucho", "texto": "Ponlo en la mesa en un cuenco pequeño y rellena desde la nevera." }
+  ],
+  "herramientas": [
+    { "que": "Bandeja de horno con papel", "siNo": "Fuente de horno de 30 × 20 cm" },
+    { "que": "Batidora de vaso o picadora", "siNo": "Batidora de mano y un vaso alto; o pasapurés, si no te importa que quede menos fino" }
+  ],
+  "horno": "Horno a 200 °C, calor arriba y abajo, sin ventilador. Con ventilador, a 180 °C.",
+  "partes": [
+    { "titulo": "Para asar", "ingredientes": [
+      { "id": "calabaza", "nombre": "calabaza pelada y sin pepitas", "corto": "calabaza", "cantidad": 400, "unidad": "g", "casera": [1, "tajada grande", "tajadas grandes"], "compra": ["calabaza", 550] },
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 1, "unidad": "ud" },
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 45, "unidad": "ml", "casera": [3, "cucharada", "cucharadas"], "compra": ["aceite-de-oliva", 45] },
+      { "id": "sal", "nombre": "sal", "cantidad": 4, "unidad": "g", "casera": [0.75, "cucharadita", "cucharaditas"], "ajuste": "prueba" }
+    ] },
+    { "titulo": "Para triturar", "ingredientes": [
+      { "id": "garbanzos", "nombre": "garbanzos cocidos y escurridos", "corto": "garbanzos cocidos", "cantidad": 250, "unidad": "g", "casera": [1.5, "vaso", "vasos"], "compra": ["garbanzos-cocidos", 250] },
+      { "id": "tahini", "nombre": "tahini (crema de sésamo)", "corto": "tahini", "cantidad": 50, "unidad": "g", "casera": [3, "cucharada", "cucharadas"] },
+      { "id": "limon", "nombre": "zumo de limón", "cantidad": 30, "unidad": "ml", "casera": [2, "cucharada", "cucharadas"], "compra": ["limon", 1] },
+      { "id": "comino", "nombre": "comino molido", "cantidad": 2, "unidad": "g", "casera": [1, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["comino-molido", 2] },
+      { "id": "agua", "nombre": "agua fría", "cantidad": 30, "unidad": "ml", "casera": [2, "cucharada", "cucharadas"], "compra": null },
+      { "id": "pimenton", "nombre": "pimentón dulce", "cantidad": 2, "unidad": "g", "casera": [1, "cucharadita rasa", "cucharaditas rasas"], "compra": ["pimenton-dulce", 2] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El asado tarda lo mismo si la calabaza cabe en una sola capa. Si no cabe, usa dos bandejas y cámbialas de altura a mitad de cocción.",
+    "molde": "Para 10 personas, dos bandejas de horno.",
+    "sabor": "Sal, comino y ajo: pon tres cuartos de lo que toque, prueba y ajusta."
+  },
+  "pasos": [
+    { "titulo": "Calienta el horno", "texto": "Ponlo a 200 °C, calor arriba y abajo, sin ventilador (con ventilador, 180 °C)." },
+    { "titulo": "Asa la calabaza", "texto": "Corta {calabaza} en dados de 2 o 3 cm. Extiéndelos en la bandeja con {ajo} sin pelar, {aceite*1/3} y {sal*1/2}. Hornea de 25 a 30 minutos.", "cronos": [{ "min": 25, "que": "Asar la calabaza" }], "punto": "La punta de un cuchillo entra sola y los bordes están dorados." },
+    { "titulo": "Deja que pierda el calor", "texto": "Espera 10 minutos: si la trituras muy caliente, la batidora salpica.", "cronos": [{ "min": 10, "que": "Templar la calabaza" }] },
+    { "titulo": "Tritura", "texto": "Pela el ajo asado y tritúralo con la calabaza, {garbanzos}, {tahini}, {limon}, {comino}, {aceite*1/3} y {sal*1/2}. Bate 2 o 3 minutos. Si queda duro, añade {agua} poco a poco.", "punto": "Está liso y, al pasar la cuchara, deja un surco que no se cierra." },
+    { "titulo": "Sirve", "texto": "Extiéndelo en un cuenco, haz un surco con la cuchara y termina con {aceite*1/3} y {pimenton}." }
+  ],
+  "arreglos": [
+    { "si": "Ha quedado muy líquido", "haz": "La calabaza llevaba mucha agua. Añade un puñado más de garbanzos o déjalo una hora en la nevera, que espesa." },
+    { "si": "Está soso o demasiado dulce", "haz": "Añade una cucharadita de limón y una pizca de sal, y vuelve a probar." }
+  ],
+  "bebida": { "con": "Cerveza rubia ligera, o vino blanco afrutado.", "sin": "Té frío con limón, o cerveza sin alcohol (la cerveza lleva gluten)." },
+  "consejos": ["Asa el doble de calabaza y guarda la mitad: en dos días tienes una crema de verduras.", "Lava los garbanzos de bote hasta que el agua no haga espuma."],
+  "variantes": [
+    { "nombre": "Más suave", "texto": "Cambia el agua por 100 g de yogur natural. Añade leche y lactosa." },
+    { "nombre": "Con picante", "texto": "Pon media cucharadita de pimentón picante. Empieza con menos: el picante no crece en proporción." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 2, "texto": "En un recipiente cerrado, 3 días en la nevera. Congelado, 2 meses; al descongelar suelta agua: bátelo otra vez." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "trinxat-de-la-cerdanya",
+  "nombre": "Trinxat de la Cerdanya",
+  "idioma": "ca",
+  "categoria": "primeros",
+  "subcategoria": "verduras",
+  "resumen": "Col de invierno y patata hervidas, aplastadas y doradas en la sartén, con panceta crujiente.",
+  "principal": "col de invierno",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de un trinxat redondo y dorado, con tiras de panceta crujiente encima" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "como primero o cena" },
+  "tiempo": { "total": 75, "trabajo": 35 },
+  "dificultad": "facil",
+  "estado": "por-probar",
+  "temporada": [11, 12, 1, 2, 3],
+  "vispera": true,
+  "sinGluten": true,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "La víspera, si quieres", "que": "Hierve y aplasta la col y la patata el día antes. A la nevera antes de dos horas. Al día siguiente solo queda dorar." }
+  ],
+  "alergenos": {
+    "lleva": [],
+    "trazas": [
+      { "id": "leche", "por": "algunas pancetas adobadas o ahumadas llevan leche o lactosa" },
+      { "id": "gluten", "por": "panceta adobada y pimienta molida" },
+      { "id": "soja", "por": "panceta adobada" },
+      { "id": "sulfitos", "por": "panceta adobada" }
+    ],
+    "otras": [
+      { "que": "Col", "por": "es de la familia de la mostaza: quien tiene alergia a la mostaza puede reaccionar" },
+      { "que": "Carne de cerdo", "por": "hay personas alérgicas a la carne de mamífero, a veces varias horas después de comerla" }
+    ],
+    "noConviene": ["Alergia a la col o a la mostaza", "Quien no coma cerdo"],
+    "cambios": [
+      { "si": "No comes cerdo", "cambia": "Quita la panceta y dora los ajos con 2 cucharadas más de aceite y media cucharadita de pimentón ahumado.", "ojo": "El embutido de pavo no es un cambio seguro: suele llevar leche o soja." },
+      { "si": "No tomas gluten, leche o soja", "cambia": "Compra panceta fresca, sin adobar, cuya etiqueta diga solo «panceta de cerdo».", "ojo": "La ahumada y la adobada son las que más ingredientes añaden." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Panceta bien hecha", "texto": "Tiene que quedar dorada por los dos lados, sin partes rosadas: 70 °C en el centro como mínimo." },
+    { "titulo": "Si lo dejas para mañana", "texto": "Extiende la col y la patata en una fuente baja para que se enfríen rápido, y a la nevera antes de dos horas." }
+  ],
+  "herramientas": [
+    { "que": "Olla de 6 litros", "siNo": "Dos ollas medianas: col en una y patata en la otra" },
+    { "que": "Sartén antiadherente de 26 cm", "siNo": "Una más pequeña: haz tortas individuales de 10 cm" },
+    { "que": "Tenedor o pasapurés de mano", "siNo": "La base de un vaso grueso. No uses batidora: queda pegajoso" },
+    { "que": "Plato llano más ancho que la sartén", "siNo": "Una tapa plana" }
+  ],
+  "partes": [
+    { "titulo": "Col y patata", "ingredientes": [
+      { "id": "col", "nombre": "col de invierno sin tronco, en tiras", "corto": "col", "cantidad": 900, "unidad": "g", "casera": [1, "col de 1,2 kg", "coles de 1,2 kg"], "compra": ["col-de-invierno", 1] },
+      { "id": "patata", "nombre": "patata", "cantidad": 650, "unidad": "g", "casera": [4, "mediana", "medianas"] },
+      { "id": "sal", "nombre": "sal, para el agua", "corto": "sal", "cantidad": 10, "unidad": "g", "casera": [2, "cucharadita rasa", "cucharaditas rasas"], "ajuste": "prueba" }
+    ] },
+    { "titulo": "Sartén", "ingredientes": [
+      { "id": "cansalada", "nombre": "panceta fresca (cansalada) en lonchas finas", "corto": "panceta", "cantidad": 200, "unidad": "g", "casera": [8, "loncha", "lonchas"] },
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 4, "unidad": "ud" },
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 30, "unidad": "ml", "casera": [2, "cucharada", "cucharadas"], "compra": ["aceite-de-oliva", 30] },
+      { "id": "pimienta", "nombre": "pimienta negra molida", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["pimienta-negra", 1] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El hervor dura lo mismo. El dorado se repite por cada sartén.",
+    "molde": "Una sartén de 26 cm da para 5. Para 10, dos sartenes o dos tandas; para 2, una de 18 cm.",
+    "sabor": "Sal y pimienta: ajusta después de aplastar, porque la panceta ya sala."
+  },
+  "pasos": [
+    { "titulo": "Hierve", "texto": "Pon a hervir 3 litros de agua con {sal}. Echa {col} y {patata}, pelada y en trozos de 4 cm. Cuece 30 minutos a fuego medio, con la olla medio tapada.", "cronos": [{ "min": 30, "que": "Hervir col y patata" }], "punto": "El cuchillo atraviesa la patata y también el nervio más gordo de la col." },
+    { "titulo": "Escurre a conciencia", "texto": "Vuelca en un colador y espera 10 minutos. Aprieta la col con una cuchara: el agua es la que rompe el trinxat.", "cronos": [{ "min": 10, "que": "Escurrir" }] },
+    { "titulo": "Dora la panceta", "texto": "Mientras, pon {cansalada} en la sartén fría, sin aceite, y sube a fuego medio. De 6 a 8 minutos, dándole la vuelta. Sácala y deja la grasa en la sartén.", "cronos": [{ "min": 6, "que": "Dorar la panceta" }], "punto": "Está crujiente y no queda nada rosado." },
+    { "titulo": "Dora los ajos", "texto": "En esa grasa, con {aceite*1/2}, dora {ajo} en láminas 1 o 2 minutos a fuego suave.", "punto": "Color de paja. Si se tuestan, amargan." },
+    { "titulo": "Aplasta y mezcla", "texto": "Aplasta la col y la patata con un tenedor, dejando algún trozo. Mezcla con {pimienta}, los ajos con su grasa y la mitad de la panceta en trocitos. Prueba de sal." },
+    { "titulo": "Cuaja en la sartén", "texto": "Calienta {aceite*1/2} a fuego medio-alto, extiende la mezcla y apriétala. Déjala 6 minutos sin tocar, dale la vuelta con el plato y dora 5 minutos más.", "cronos": [{ "min": 6, "que": "Primera cara" }, { "min": 5, "que": "Segunda cara" }], "punto": "Costra dorada por los dos lados y se mueve entero al sacudir la sartén." },
+    { "titulo": "Sirve", "texto": "Pásalo a un plato y reparte por encima el resto de la panceta." }
+  ],
+  "arreglos": [
+    { "si": "Se rompe al darle la vuelta", "haz": "Le sobra agua. Remuévelo en la sartén 5 minutos para que se seque, vuelve a apretarlo y dora sin prisa. Partido también está rico." },
+    { "si": "Se pega", "haz": "Baja el fuego, despega los bordes con una espátula y añade una cucharada de aceite por el borde." }
+  ],
+  "bebida": { "con": "Vino tinto joven de altura, o cerveza tostada.", "sin": "Zumo de manzana poco dulce con agua con gas." },
+  "consejos": ["La col que ha pasado una helada es más dulce y tierna: por eso es plato de invierno.", "Si no encuentras col de invierno, usa col rizada y cuécela 5 minutos menos."],
+  "variantes": [
+    { "nombre": "Con butifarra negra", "texto": "Desmenuza 200 g de butifarra negra y mézclala antes de cuajar. Mira en la etiqueta si lleva piñones, leche o gluten." },
+    { "nombre": "Con huevo", "texto": "Sirve cada ración con un huevo a la plancha bien cuajado. Añade huevo." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 0, "texto": "Tapado, 3 días en la nevera; se recalienta en la sartén, no en el microondas, para que vuelva la costra. No lo congeles: la patata suelta agua." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

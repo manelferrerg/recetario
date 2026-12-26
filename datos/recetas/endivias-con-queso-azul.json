@@ -1,0 +1,89 @@
+{
+  "slug": "endivias-con-queso-azul",
+  "nombre": "Endivias con queso azul, manzana y nueces",
+  "categoria": "aperitivos",
+  "subcategoria": "frios",
+  "resumen": "Barquitas crujientes con crema de queso azul, dados de manzana y nueces. Sin encender el fuego.",
+  "principal": "endivia",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de unas hojas de endivia rellenas de crema de queso, dados de manzana y nueces" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "de aperitivo, 4 hojas por persona" },
+  "tiempo": { "total": 20, "trabajo": 20 },
+  "dificultad": "facil",
+  "estado": "por-probar",
+  "temporada": [10, 11, 12, 1, 2, 3],
+  "vispera": false,
+  "sinGluten": true,
+  "sinLactosa": false,
+  "antelacion": [
+    { "cuando": "Media hora antes", "que": "Saca el queso azul de la nevera: se aplasta mejor." },
+    { "cuando": "La víspera, si quieres", "que": "Puedes dejar hecha la crema, tapada y en la nevera. Las hojas se rellenan al momento." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "leche", "por": "queso azul, queso crema y yogur" },
+      { "id": "frutos-de-cascara", "por": "nueces" }
+    ],
+    "trazas": [
+      { "id": "gluten", "por": "queso azul, queso crema y pimienta molida" },
+      { "id": "huevo", "por": "algunos quesos llevan lisozima (E-1105), que sale del huevo" },
+      { "id": "cacahuetes", "por": "bolsa de nueces" },
+      { "id": "sesamo", "por": "bolsa de nueces" }
+    ],
+    "otras": [
+      { "que": "Manzana", "por": "la alergia a la fruta con hueso o con pepitas es frecuente, y suele estar sobre todo en la piel" },
+      { "que": "Endivia", "por": "es de la familia de la lechuga, que también da reacciones" }
+    ],
+    "noConviene": ["Alergia a la leche o intolerancia a la lactosa", "Alergia a las nueces o a otros frutos de cáscara", "Alergia a la manzana"],
+    "cambios": [
+      { "si": "No tomas leche", "cambia": "Rellena las hojas con aguacate aplastado con limón y una pizca de sal.", "ojo": "El aguacate puede dar reacción a quien tiene alergia al látex." },
+      { "si": "No tomas frutos de cáscara", "cambia": "Pon pipas de calabaza tostadas en lugar de nueces.", "ojo": "Mira que la bolsa no avise de trazas de frutos de cáscara, cacahuete o sésamo." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Plato crudo", "texto": "Nada de esta receta pasa por el fuego. Lava las hojas una a una y sécalas bien." },
+    { "titulo": "Embarazadas, menores de 5 años, mayores de 65 y defensas bajas", "texto": "Que eviten el queso azul si la etiqueta no dice «leche pasteurizada»: puede llevar listeria. Lo más prudente para ellos es hacer la crema con un queso curado de leche pasteurizada, rallado en casa, y desinfectar las hojas con lejía apta para el agua de beber, según su etiqueta, y aclararlas bien." }
+  ],
+  "herramientas": [
+    { "que": "Cuenco mediano y tenedor", "siNo": "Batidora de mano, si quieres la crema más fina" },
+    { "que": "Cuchillo y tabla", "siNo": "" },
+    { "que": "Fuente llana de 30 cm", "siNo": "Dos platos llanos" }
+  ],
+  "partes": [
+    { "titulo": "Crema de queso", "ingredientes": [
+      { "id": "queso-azul", "nombre": "queso azul", "cantidad": 125, "unidad": "g", "casera": [1, "cuña pequeña", "cuñas pequeñas"] },
+      { "id": "queso-crema", "nombre": "queso crema para untar", "corto": "queso crema", "cantidad": 75, "unidad": "g", "casera": [3, "cucharada colmada", "cucharadas colmadas"] },
+      { "id": "yogur-natural", "nombre": "yogur natural sin azúcar", "corto": "yogur natural", "cantidad": 50, "unidad": "g", "casera": [3, "cucharada", "cucharadas"] },
+      { "id": "pimienta", "nombre": "pimienta negra molida", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["pimienta-negra", 1] }
+    ] },
+    { "titulo": "Barquitas", "ingredientes": [
+      { "id": "endivia", "uno": "endivia mediana", "varios": "endivias medianas", "cantidad": 3, "unidad": "ud", "gramos": 400 },
+      { "id": "manzana", "uno": "manzana pequeña", "varios": "manzanas pequeñas", "cantidad": 1, "unidad": "ud", "gramos": 150 },
+      { "id": "limon", "nombre": "zumo de limón", "cantidad": 10, "unidad": "ml", "casera": [2, "cucharadita", "cucharaditas"], "compra": ["limon", 0.5] },
+      { "id": "nueces", "nombre": "nueces peladas", "cantidad": 60, "unidad": "g", "casera": [1, "puñado grande", "puñados grandes"] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "Con más raciones solo crece el rato de rellenar: cuenta unos 5 minutos por cada 10 hojas.",
+    "sabor": "Pimienta: pon la mitad de lo que toque, prueba y ajusta."
+  },
+  "pasos": [
+    { "titulo": "Haz la crema", "texto": "Aplasta con un tenedor {queso-azul} con {queso-crema} y {yogur-natural} hasta que quede una crema espesa. Añade {pimienta}. No le pongas sal: el queso ya la lleva.", "punto": "Se sostiene en la cuchara sin caerse." },
+    { "titulo": "Prepara la manzana", "texto": "Lava {manzana}, sin pelar, quítale el corazón y córtala en dados de medio centímetro. Mézclalos enseguida con {limon}, para que no se oscurezcan." },
+    { "titulo": "Trocea las nueces", "texto": "Parte con las manos {nueces} en trozos del tamaño de un garbanzo." },
+    { "titulo": "Separa las hojas", "texto": "Quita las hojas feas de fuera de {endivia}, corta un centímetro de la base y separa las {=4} hojas más enteras. Lávalas y sécalas una a una." },
+    { "titulo": "Rellena y sirve", "texto": "Pon en cada hoja una cucharadita colmada de crema, unos dados de manzana y unos trozos de nuez. Sirve enseguida.", "punto": "La hoja cruje al morder. Si esperas, se ablanda." }
+  ],
+  "arreglos": [
+    { "si": "La crema ha quedado líquida", "haz": "Métela 20 minutos en la nevera o añade una cucharada más de queso crema." },
+    { "si": "Amarga demasiado", "haz": "Quita el corazón blanco de la base de las endivias y sube un poco la manzana." }
+  ],
+  "bebida": { "con": "Vino blanco con un punto dulce, o cava brut.", "sin": "Mosto blanco muy frío, o zumo de manzana con agua con gas." },
+  "consejos": ["Guarda las endivias a oscuras: con la luz se ponen verdes y amargan más.", "Si te sobran hojas pequeñas, pícalas y mézclalas con la crema que quede: sirve para un bocadillo."],
+  "variantes": [
+    { "nombre": "Con pera", "texto": "Cambia la manzana por una pera firme. La pera también entra en la alergia a la fruta con pepitas." },
+    { "nombre": "A la plancha", "texto": "Parte las endivias por la mitad a lo largo, dóralas 5 minutos con un poco de aceite y pon la crema por encima." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 0, "texto": "La crema sola aguanta 3 días en la nevera, tapada. Las hojas montadas, al momento. No se congela." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

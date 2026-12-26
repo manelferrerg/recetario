@@ -1,0 +1,30 @@
+{
+ "name": "Recetario",
+ "short_name": "Recetario",
+ "description": "Recetas caseras para cinco personas, con las cantidades que se ajustan solas, lista de la compra, avisos de alérgenos y modo cocina para el móvil.",
+ "lang": "es",
+ "id": "/recetario/",
+ "start_url": "/recetario/",
+ "scope": "/recetario/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#c5366f",
+ "icons": [
+  {
+   "src": "iconos/icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "iconos/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "iconos/icono-512-recortable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

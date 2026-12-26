@@ -1,0 +1,92 @@
+{
+  "slug": "lentejas-estofadas",
+  "nombre": "Lentejas estofadas con verduras",
+  "categoria": "primeros",
+  "subcategoria": "legumbres",
+  "resumen": "Lentejas pardinas con zanahoria, patata y un sofrito suave. Sin carne y sin remojo.",
+  "principal": "lentejas",
+  "imagen": { "tipo": "foto", "alt": "Lentejas estofadas con trozos de verdura en un plato hondo, con un cucharón" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "como primero, 80 g de lenteja en crudo por persona" },
+  "tiempo": { "total": 75, "trabajo": 25 },
+  "dificultad": "facil",
+  "estado": "por-probar",
+  "temporada": [10, 11, 12, 1, 2, 3],
+  "todoElAno": true,
+  "vispera": true,
+  "sinGluten": false,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "Remojo", "que": "La lenteja pardina no lo necesita. Si usas lenteja castellana, más grande, ponla en agua fría 2 horas antes." },
+    { "cuando": "La víspera, si quieres", "que": "Ganan de un día para otro. Enfríalas en recipientes bajos y a la nevera antes de dos horas." }
+  ],
+  "alergenos": {
+    "lleva": [],
+    "trazas": [
+      { "id": "gluten", "por": "entre las lentejas puede haber granos de trigo o cebada; también en las especias molidas" }
+    ],
+    "otras": [
+      { "que": "Lentejas", "por": "son una de las alergias a legumbres más habituales en España, sobre todo en niños" },
+      { "que": "Tomate, zanahoria y cebolla", "por": "pueden dar reacción a quien tiene alergia a varias verduras y frutas a la vez, aunque estén cocinadas" }
+    ],
+    "noConviene": ["Alergia a las lentejas, los garbanzos o los guisantes", "Celiaquía, si las lentejas no llevan «sin gluten» en el envase"],
+    "cambios": [
+      { "si": "No tomas gluten", "cambia": "Compra lentejas y especias que digan «sin gluten» en el envase.", "ojo": "Con lentejas corrientes no basta con repasarlas a mano." },
+      { "si": "Tienes alergia a las legumbres", "cambia": "Aquí no hay cambio posible: elige otro plato.", "ojo": "No pruebes con garbanzos ni guisantes: se parecen mucho a la lenteja." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Al recalentar", "texto": "Que hierva y humee por igual, removiendo. Para embarazadas, menores de 5 años, mayores de 65 y defensas bajas, 70 °C durante 2 minutos." },
+    { "titulo": "Si añades caldo o pastilla", "texto": "Mira la etiqueta: suelen llevar apio y, a veces, gluten o leche." }
+  ],
+  "herramientas": [
+    { "que": "Olla de 5 litros con tapa", "siNo": "Olla rápida: 15 minutos desde que coge presión, y las patatas en trozos más grandes" },
+    { "que": "Sartén de 24 cm, para el sofrito", "siNo": "Haz el sofrito en la olla y añade después las lentejas y el agua" }
+  ],
+  "partes": [
+    { "titulo": "Guiso", "ingredientes": [
+      { "id": "lentejas", "nombre": "lentejas pardinas", "cantidad": 400, "unidad": "g", "casera": [2, "vaso", "vasos"], "compra": ["lentejas-pardinas", 400] },
+      { "id": "agua", "nombre": "agua fría", "cantidad": 1600, "unidad": "ml", "casera": [8, "vaso", "vasos"], "compra": null },
+      { "id": "zanahoria", "nombre": "zanahoria", "cantidad": 200, "unidad": "g", "casera": [2, "grande", "grandes"] },
+      { "id": "patata", "nombre": "patata", "cantidad": 300, "unidad": "g", "casera": [2, "mediana", "medianas"] },
+      { "id": "laurel", "uno": "hoja de laurel", "varios": "hojas de laurel", "cantidad": 1, "unidad": "ud" },
+      { "id": "sal", "nombre": "sal", "cantidad": 10, "unidad": "g", "casera": [2, "cucharadita rasa", "cucharaditas rasas"], "ajuste": "prueba" }
+    ] },
+    { "titulo": "Sofrito", "ingredientes": [
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 45, "unidad": "ml", "casera": [3, "cucharada", "cucharadas"], "compra": ["aceite-de-oliva", 45] },
+      { "id": "cebolla", "nombre": "cebolla", "cantidad": 200, "unidad": "g", "casera": [1, "grande", "grandes"] },
+      { "id": "pimiento", "nombre": "pimiento verde", "cantidad": 100, "unidad": "g", "casera": [1, "italiano", "italianos"], "compra": ["pimiento-verde", 1] },
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 2, "unidad": "ud" },
+      { "id": "tomate", "nombre": "tomate triturado", "cantidad": 100, "unidad": "g", "casera": [6, "cucharada", "cucharadas"], "compra": ["tomate-triturado", 100] },
+      { "id": "pimenton", "nombre": "pimentón dulce", "cantidad": 3, "unidad": "g", "casera": [1, "cucharadita colmada", "cucharaditas colmadas"], "compra": ["pimenton-dulce", 3] },
+      { "id": "comino", "nombre": "comino molido", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["comino-molido", 1] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "La cocción dura lo mismo. Con más cantidad tarda más en arrancar a hervir: cuenta desde entonces.",
+    "molde": "Para 10 personas, olla de 8 litros o más. Para 2, una de 3 litros y un poco más de agua en proporción, porque se evapora antes.",
+    "sabor": "Sal y comino: pon tres cuartos de lo que toque, prueba y ajusta al final."
+  },
+  "pasos": [
+    { "titulo": "Repasa las lentejas", "texto": "Extiende {lentejas} en un plato, quita piedrecitas y granos raros, y lávalas bajo el grifo." },
+    { "titulo": "Pon la olla", "texto": "Mete las lentejas en la olla con {agua} y {laurel}. Fuego fuerte hasta que hierva, unos 10 minutos, y quita la espuma." },
+    { "titulo": "Haz el sofrito", "texto": "Mientras, calienta {aceite} en la sartén a fuego medio-bajo. Echa {cebolla}, {pimiento} y {ajo}, todo picado pequeño, y cocina 10 minutos. Añade {tomate} y sigue 5 minutos.", "cronos": [{ "min": 15, "que": "Sofrito" }], "punto": "La cebolla está blanda y casi transparente, y el tomate ya no tiene agua." },
+    { "titulo": "Pimentón, fuera del fuego", "texto": "Aparta la sartén y mezcla {pimenton} y {comino}. Vuelca el sofrito en la olla enseguida: el pimentón se quema en segundos y amarga." },
+    { "titulo": "Primera cocción", "texto": "Añade {zanahoria} en rodajas de 1 cm. Baja el fuego, tapa a medias y cuece 20 minutos con un hervor suave.", "cronos": [{ "min": 20, "que": "Lentejas con zanahoria" }] },
+    { "titulo": "Añade la patata", "texto": "Pela {patata} y pártela en trozos de 3 cm, rompiendo el final de cada corte para que suelte almidón. Añádela con {sal} y cuece 20 minutos más. Si se queda seco, añade agua caliente.", "cronos": [{ "min": 20, "que": "Lentejas con patata" }], "punto": "La lenteja está tierna pero entera, y el cuchillo atraviesa la patata." },
+    { "titulo": "Reposa", "texto": "Apaga, tapa y espera 10 minutos. Quita el laurel y sirve.", "cronos": [{ "min": 10, "que": "Reposo" }], "punto": "El caldo ha espesado un poco y cubre la cuchara." }
+  ],
+  "arreglos": [
+    { "si": "Ha quedado muy caldoso", "haz": "Saca un cucharón de lentejas con patata, aplástalo y devuélvelo a la olla. Cuece 5 minutos sin tapa." },
+    { "si": "Las lentejas siguen duras", "haz": "Añade medio vaso de agua caliente y dales 10 minutos más. Las lentejas viejas tardan más." },
+    { "si": "Se han pasado de sal", "haz": "Añade agua caliente y unos trozos de patata, y cuece hasta que esté tierna." }
+  ],
+  "bebida": { "con": "Vino tinto joven.", "sin": "Mosto tinto, o agua con gas con limón." },
+  "consejos": ["Empieza siempre con agua fría: la lenteja se hidrata poco a poco y no se le suelta la piel.", "Un chorrito de vinagre en el plato las hace más ligeras. El vinagre de vino lleva sulfitos."],
+  "variantes": [
+    { "nombre": "Con chorizo", "texto": "Añade 150 g de chorizo en rodajas con la zanahoria y pon la mitad de sal. Mira la etiqueta: muchos chorizos llevan leche, soja, sulfitos o gluten." },
+    { "nombre": "Con arroz", "texto": "Cambia la patata por 80 g de arroz y añádelo 18 minutos antes del final, con un vaso más de agua." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 3, "texto": "En recipientes cerrados, 3 días en la nevera. Congeladas, 3 meses, mejor sin la patata: al descongelar se vuelve harinosa." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

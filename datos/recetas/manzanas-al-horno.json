@@ -1,0 +1,87 @@
+{
+  "slug": "manzanas-al-horno",
+  "nombre": "Manzanas al horno con pasas y canela",
+  "categoria": "postres",
+  "subcategoria": "fruta",
+  "resumen": "Manzanas enteras asadas en su jugo, con mantequilla, azúcar moreno, pasas y un poco de vino dulce.",
+  "principal": "manzana",
+  "imagen": { "tipo": "foto", "alt": "Manzana asada entera, con la piel arrugada y brillante y el centro relleno, en un plato de cristal" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "una manzana por persona" },
+  "tiempo": { "total": 65, "trabajo": 15 },
+  "dificultad": "facil",
+  "estado": "por-probar",
+  "temporada": [9, 10, 11, 12, 1, 2, 3],
+  "todoElAno": true,
+  "vispera": true,
+  "sinGluten": true,
+  "sinLactosa": false,
+  "antelacion": [
+    { "cuando": "La víspera, si quieres", "que": "Se pueden asar el día antes y servir frías, o templarlas 10 minutos en el horno a 150 °C." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "leche", "por": "mantequilla" },
+      { "id": "sulfitos", "por": "vino dulce; las pasas también pueden llevarlos" }
+    ],
+    "trazas": [
+      { "id": "frutos-de-cascara", "por": "bolsa de pasas" },
+      { "id": "cacahuetes", "por": "bolsa de pasas" },
+      { "id": "gluten", "por": "canela molida" }
+    ],
+    "otras": [
+      { "que": "Manzana", "por": "asarla no la hace segura: en muchas personas la alergia es a una proteína que aguanta el calor" },
+      { "que": "Canela", "por": "puede irritar o dar reacción a personas sensibles" }
+    ],
+    "noConviene": ["Alergia a la manzana, la pera o el melocotón", "Alergia a la leche", "Niños y embarazadas, si se hace con vino: el alcohol no se va del todo"],
+    "cambios": [
+      { "si": "Tienes alergia a la leche", "cambia": "Cambia la mantequilla por 30 ml de aceite de oliva suave.", "ojo": "La margarina puede llevar leche o soja: mira la etiqueta." },
+      { "si": "No tomas alcohol o sulfitos", "cambia": "Cambia el vino por zumo de naranja recién exprimido.", "ojo": "Mira también las pasas: muchas llevan sulfitos." },
+      { "si": "Tienes alergia a la manzana", "cambia": "Aquí no hay cambio posible: elige otro postre.", "ojo": "La pera y el membrillo son de la misma familia: no los uses como sustitutos." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Queman mucho por dentro", "texto": "El relleno guarda el calor más rato que la piel. Espera 10 minutos antes de dárselas a los niños." }
+  ],
+  "herramientas": [
+    { "que": "Descorazonador", "siNo": "Cuchillo pequeño y una cucharilla" },
+    { "que": "Fuente de horno de 30 × 20 cm", "siNo": "Un molde redondo de 24 cm: tienen que quedar juntas, para que no se tumben" }
+  ],
+  "horno": "Horno a 180 °C, calor arriba y abajo, sin ventilador. Con ventilador, a 160 °C.",
+  "partes": [
+    { "titulo": "", "ingredientes": [
+      { "id": "manzana", "uno": "manzana reineta o golden", "varios": "manzanas reineta o golden", "cantidad": 5, "unidad": "ud", "gramos": 1000, "compra": ["manzana-reineta", 5] },
+      { "id": "azucar", "nombre": "azúcar moreno", "cantidad": 50, "unidad": "g", "casera": [4, "cucharada", "cucharadas"], "compra": ["azucar-moreno", 50] },
+      { "id": "pasas", "nombre": "pasas sin pepitas", "corto": "pasas", "cantidad": 40, "unidad": "g", "casera": [4, "cucharada", "cucharadas"] },
+      { "id": "canela", "nombre": "canela molida", "cantidad": 3, "unidad": "g", "casera": [1, "cucharadita colmada", "cucharaditas colmadas"], "compra": ["canela-molida", 3] },
+      { "id": "mantequilla", "nombre": "mantequilla sin sal", "corto": "mantequilla", "cantidad": 50, "unidad": "g", "casera": [5, "dado", "dados"] },
+      { "id": "vino", "nombre": "vino dulce (moscatel)", "corto": "vino dulce", "cantidad": 100, "unidad": "ml", "casera": [0.5, "vaso", "vasos"], "compra": ["vino-dulce", 100] },
+      { "id": "agua", "nombre": "agua", "cantidad": 50, "unidad": "ml", "casera": [0.25, "vaso", "vasos"], "compra": null }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El tiempo depende del tamaño de la manzana, no de cuántas haya. Las de más de 250 g pueden pedir 10 minutos más.",
+    "molde": "Para 10 manzanas, una fuente de 40 × 30 cm o dos de 30 × 20 cm. En el fondo tiene que haber siempre un dedo de líquido.",
+    "sabor": "Canela: si doblas, pon una vez y media y prueba."
+  },
+  "pasos": [
+    { "titulo": "Enciende el horno", "texto": "Ponlo a 180 °C, calor arriba y abajo, sin ventilador (con ventilador, 160 °C)." },
+    { "titulo": "Prepara las manzanas", "texto": "Lava y seca {manzana}. Quita el corazón sin llegar al fondo, para que no se escape el relleno. Haz un corte fino en la piel, todo alrededor, a media altura: así no revientan." },
+    { "titulo": "Rellena", "texto": "Mezcla {azucar}, {pasas} y {canela}. Reparte la mezcla en los huecos y tapa cada uno con su parte de {mantequilla}." },
+    { "titulo": "Al horno", "texto": "Colócalas en la fuente, echa en el fondo {vino} y {agua}, y hornea de 35 a 40 minutos. A los 20 minutos, riégalas con su jugo.", "cronos": [{ "min": 20, "que": "Regar las manzanas" }, { "min": 35, "que": "Hornear las manzanas" }], "punto": "La piel está arrugada y un pincho entra por el lado sin esfuerzo." },
+    { "titulo": "Reposa", "texto": "Espera 10 minutos y sirve con el jugo de la fuente por encima.", "cronos": [{ "min": 10, "que": "Reposo" }] }
+  ],
+  "arreglos": [
+    { "si": "Se han abierto", "haz": "Se han pasado o les faltaba el corte. Sírvelas en cuenco, con el jugo: el sabor es el mismo." },
+    { "si": "El jugo ha quedado aguado", "haz": "Cuécelo 3 minutos en un cazo hasta que se vuelva jarabe." },
+    { "si": "Siguen duras", "haz": "Tapa con papel de aluminio y hornea 10 minutos más." }
+  ],
+  "bebida": { "con": "Vino dulce de moscatel, el mismo del horno.", "sin": "Infusión de manzanilla, o zumo de naranja." },
+  "consejos": ["La reineta es ácida y se deshace; la golden es más dulce y aguanta entera. Las dos valen.", "Si las manzanas se tumban, corta una rodaja muy fina de la base."],
+  "variantes": [
+    { "nombre": "Con nueces", "texto": "Añade 40 g de nueces troceadas al relleno. Añade frutos de cáscara." },
+    { "nombre": "Con crema", "texto": "Sirve con yogur natural o con un poco de nata líquida." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 0, "texto": "Tapadas y con su jugo, 3 días en la nevera. No se congelan: se quedan en puré." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

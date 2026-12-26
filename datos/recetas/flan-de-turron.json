@@ -1,0 +1,95 @@
+{
+  "slug": "flan-de-turron",
+  "nombre": "Flan de turrón",
+  "categoria": "postres",
+  "subcategoria": "cremas",
+  "resumen": "Flanes individuales al baño maría con el turrón blando que sobra de las fiestas. Se hacen la víspera.",
+  "principal": "turrón blando",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de un flan de turrón con caramelo líquido y trocitos de almendra" },
+  "raciones": { "base": 5, "unidad": "flanes", "nota": "5 flaneras de 150 ml", "molde": true },
+  "tiempo": { "total": 75, "trabajo": 30, "previo": "4 horas de nevera" },
+  "dificultad": "media",
+  "estado": "por-probar",
+  "temporada": [12, 1],
+  "vispera": true,
+  "sinGluten": true,
+  "sinLactosa": false,
+  "antelacion": [
+    { "cuando": "La víspera, mejor", "que": "Necesita 4 horas de nevera como mínimo para desmoldarse entero. De un día para otro queda más fino." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "huevo", "por": "huevos, y la clara que lleva el turrón" },
+      { "id": "leche", "por": "leche entera" },
+      { "id": "frutos-de-cascara", "por": "almendra del turrón" }
+    ],
+    "trazas": [
+      { "id": "gluten", "por": "turrón: mira que no lleve oblea ni trigo" },
+      { "id": "soja", "por": "turrón" },
+      { "id": "cacahuetes", "por": "turrón" },
+      { "id": "sesamo", "por": "turrón" }
+    ],
+    "otras": [
+      { "que": "Almendra y miel", "por": "la almendra puede dar reacción a quien tiene alergia al melocotón; la miel, a personas con alergia al polen" }
+    ],
+    "noConviene": ["Alergia al huevo, a la leche o a la almendra", "Menores de 1 año: el turrón lleva miel"],
+    "cambios": [
+      { "si": "No tomas lactosa", "cambia": "Usa leche entera «sin lactosa» y mira la etiqueta del turrón.", "ojo": "Sigue siendo leche: no sirve para una alergia a la leche." },
+      { "si": "Tienes alergia a la leche", "cambia": "Usa bebida de almendra sin azúcar, la misma cantidad.", "ojo": "La de avena lleva gluten y la de soja es otro alérgeno." },
+      { "si": "Tienes alergia al huevo o a la almendra", "cambia": "Aquí no hay cambio posible: elige otro postre.", "ojo": "Sin huevo no cuaja, y sin almendra no hay turrón." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Huevo cuajado", "texto": "El centro del flan tiene que llegar a 70 °C. Con los tiempos de esta ficha se alcanza; si dudas, usa el termómetro en un flan." },
+    { "titulo": "Caramelo", "texto": "Pasa de 170 °C y se pega a la piel. Aparta a los niños y no lo toques ni lo pruebes hasta que esté frío." },
+    { "titulo": "A la nevera antes de dos horas", "texto": "Deja que pierdan el calor una hora fuera, como mucho, y guárdalos tapados." },
+    { "titulo": "Embarazadas, menores de 5 años, mayores de 65 y defensas bajas", "texto": "Que esté bien cuajado también en el centro, sin partes líquidas: 70 °C durante 2 minutos. La alternativa es hacerlo con huevo pasteurizado." }
+  ],
+  "herramientas": [
+    { "que": "5 flaneras de 150 ml", "siNo": "Un molde de 1 litro y unos 18 cm: hornea de 55 a 60 minutos" },
+    { "que": "Fuente de horno honda donde quepan, para el baño maría", "siNo": "Una bandeja alta con un paño doblado en el fondo" },
+    { "que": "Batidora de mano y colador fino", "siNo": "Tenedor y paciencia: aplasta bien el turrón antes de calentarlo" },
+    { "que": "Cazo pequeño, para el caramelo", "siNo": "Caramelo líquido comprado: 1 cucharada por flanera" }
+  ],
+  "horno": "Horno a 160 °C, calor arriba y abajo, sin ventilador. Con ventilador, a 140 °C.",
+  "partes": [
+    { "titulo": "Caramelo", "ingredientes": [
+      { "id": "azucar-caramelo", "nombre": "azúcar blanco, para el caramelo", "corto": "azúcar", "cantidad": 100, "unidad": "g", "casera": [0.5, "vaso", "vasos"], "compra": ["azucar", 100] },
+      { "id": "agua", "nombre": "agua", "cantidad": 30, "unidad": "ml", "casera": [2, "cucharada", "cucharadas"], "compra": null },
+      { "id": "limon", "nombre": "zumo de limón", "cantidad": 5, "unidad": "ml", "casera": [1, "cucharadita", "cucharaditas"], "compra": ["limon", 0.25] }
+    ] },
+    { "titulo": "Flan", "ingredientes": [
+      { "id": "turron", "nombre": "turrón blando de almendra", "corto": "turrón blando", "cantidad": 150, "unidad": "g", "casera": [0.5, "tableta", "tabletas"], "caseraAprox": true, "compra": ["turron-blando", 150] },
+      { "id": "leche", "nombre": "leche entera", "cantidad": 350, "unidad": "ml", "casera": [1.75, "vaso", "vasos"], "compra": ["leche-entera", 350] },
+      { "id": "azucar", "nombre": "azúcar blanco", "corto": "azúcar", "cantidad": 40, "unidad": "g", "casera": [3, "cucharada", "cucharadas"] },
+      { "id": "huevo", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "cantidad": 4, "unidad": "ud" }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El horno tarda lo mismo con más flaneras, siempre que el agua llegue a media altura en todas.",
+    "molde": "Cambia el número de flaneras de 150 ml, no el tamaño. En un molde grande, el tiempo sube a unos 55 o 60 minutos por litro."
+  },
+  "pasos": [
+    { "titulo": "Haz el caramelo", "texto": "Pon en el cazo {azucar-caramelo}, {agua} y {limon}. Fuego medio, sin remover, de 8 a 10 minutos. Repártelo enseguida en las flaneras y muévelas para cubrir el fondo.", "cronos": [{ "min": 8, "que": "Caramelo" }], "punto": "Color de té fuerte. Si se pone marrón oscuro, amarga." },
+    { "titulo": "Prepara el baño maría", "texto": "Enciende el horno a 160 °C, calor arriba y abajo y sin ventilador. Calienta agua hasta que esté muy caliente, sin que hierva." },
+    { "titulo": "Funde el turrón", "texto": "Desmenuza {turron} en un cazo con {leche} y {azucar}. Calienta 5 minutos a fuego suave, removiendo, sin que hierva. Tritura.", "punto": "No quedan trozos de turrón." },
+    { "titulo": "Mezcla con los huevos", "texto": "Bate {huevo} con un tenedor, sin hacer espuma. Añade la leche templada en hilo, removiendo, y cuélalo todo.", "punto": "Crema lisa y sin burbujas: la espuma deja agujeros." },
+    { "titulo": "Hornea", "texto": "Llena las flaneras, ponlas en la fuente y echa el agua caliente hasta media altura. Tapa con papel de aluminio y hornea de 35 a 40 minutos.", "cronos": [{ "min": 35, "que": "Hornear los flanes" }], "punto": "Los bordes están cuajados y el centro tiembla como una gelatina. En el centro, 70 °C como mínimo." },
+    { "titulo": "Enfría", "texto": "Saca las flaneras del agua y espera 1 hora. Después, tapadas, 4 horas en la nevera.", "cronos": [{ "min": 60, "que": "Flanes, a la nevera" }] },
+    { "titulo": "Desmolda", "texto": "Pasa un cuchillo por el borde, mete la base 10 segundos en agua caliente, tapa con un plato y dale la vuelta." }
+  ],
+  "arreglos": [
+    { "si": "No cuaja", "haz": "Vuelve a meterlo en el baño maría caliente, tapado, de 10 en 10 minutos." },
+    { "si": "Sale con agujeros", "haz": "El agua hervía o la mezcla tenía espuma. Se come igual; la próxima vez, horno a 150 °C." },
+    { "si": "Se rompe al desmoldar", "haz": "Sírvelo en copa, a cucharadas, con el caramelo por encima." }
+  ],
+  "bebida": { "con": "Vino dulce, o cava semiseco.", "sin": "Leche fría con canela (lleva leche), o infusión de naranja." },
+  "consejos": ["Si el turrón es muy dulce, quita el azúcar del flan: con el caramelo basta.", "Guarda las cáscaras de limón: una tira en la leche, mientras se calienta, da buen aroma."],
+  "variantes": [
+    { "nombre": "Un flan grande", "texto": "Con el doble de todo, llena un molde de 1,5 litros. Hornea a 160 °C hasta que el centro tiemble y marque 70 °C: empieza a mirarlo a los 60 minutos." },
+    { "nombre": "Más cremoso", "texto": "Cambia 100 ml de leche por nata líquida." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 0, "texto": "En su molde y tapado, 3 días en la nevera. No se congela: al descongelar suelta agua." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

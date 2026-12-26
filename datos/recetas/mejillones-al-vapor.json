@@ -1,0 +1,84 @@
+{
+  "slug": "mejillones-al-vapor",
+  "nombre": "Mejillones al vapor con laurel y limón",
+  "categoria": "aperitivos",
+  "subcategoria": "calientes",
+  "resumen": "Mejillones abiertos en su propio vapor, con vino blanco, laurel y limón. Diez minutos de fuego.",
+  "principal": "mejillón",
+  "imagen": { "tipo": "foto", "alt": "Olla de mejillones al vapor abiertos, con perejil picado y limón al lado" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "de aperitivo, 300 g con concha por persona" },
+  "tiempo": { "total": 35, "trabajo": 25 },
+  "dificultad": "facil",
+  "estado": "por-probar",
+  "temporada": [9, 10, 11, 12, 1, 2, 3],
+  "vispera": false,
+  "sinGluten": true,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "El mismo día", "que": "Compra los mejillones el día que los vayas a comer o, como mucho, la víspera. Guárdalos en la parte más fría de la nevera, tapados con un paño húmedo; ni en agua ni en una bolsa cerrada." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "moluscos", "por": "mejillones" },
+      { "id": "sulfitos", "por": "vino blanco" }
+    ],
+    "trazas": [
+      { "id": "crustaceos", "por": "a veces hay un cangrejo diminuto dentro de la concha" },
+      { "id": "gluten", "por": "pimienta envasada" }
+    ],
+    "otras": [
+      { "que": "Ácaros y marisco", "por": "quien tiene alergia a los ácaros o al marisco puede reaccionar también al mejillón" },
+      { "que": "Limón", "por": "los cítricos dan reacciones a algunas personas" }
+    ],
+    "noConviene": ["Alergia a los moluscos o a los crustáceos", "Sensibilidad a los sulfitos", "Quien evite el alcohol: parte del vino se queda en el caldo"],
+    "cambios": [
+      { "si": "No tomas alcohol o sulfitos", "cambia": "Cambia el vino por la misma cantidad de agua y añade la piel de medio limón más.", "ojo": "No uses vinagre de vino: también lleva sulfitos." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "90 °C durante 90 segundos", "texto": "Es la temperatura segura para los moluscos. Por eso los dejas 2 minutos más desde que se abren, aunque muchas recetas los saquen antes." },
+    { "titulo": "Con etiqueta sanitaria", "texto": "Compra solo mejillones que la lleven. Los recogidos por tu cuenta pueden tener toxinas del mar, y cocerlos no las elimina." },
+    { "titulo": "Tira los dudosos", "texto": "Antes de cocer, los rotos y los abiertos que no se cierran. Después de cocer, los que siguen cerrados." },
+    { "titulo": "Embarazadas, menores de 5 años, mayores de 65 y defensas bajas", "texto": "Solo bien cocidos y recién hechos; nunca crudos ni a medio abrir." }
+  ],
+  "herramientas": [
+    { "que": "Olla de 6 litros con tapa", "siNo": "Dos cazuelas medianas con tapa, la mitad en cada una" },
+    { "que": "Cuchillo pequeño y estropajo nuevo", "siNo": "Un cepillo de cerdas duras, solo para esto" },
+    { "que": "Colador y paño fino, para el caldo", "siNo": "Papel de cocina doblado dentro del colador" }
+  ],
+  "partes": [
+    { "titulo": "", "ingredientes": [
+      { "id": "mejillones", "nombre": "mejillones con concha", "cantidad": 1500, "unidad": "g", "casera": [45, "mejillón mediano", "mejillones medianos"], "caseraAprox": true },
+      { "id": "vino", "nombre": "vino blanco seco", "cantidad": 100, "unidad": "ml", "casera": [0.5, "vaso", "vasos"], "compra": ["vino-blanco", 100] },
+      { "id": "laurel", "uno": "hoja de laurel", "varios": "hojas de laurel", "cantidad": 2, "unidad": "ud" },
+      { "id": "pimienta", "uno": "grano de pimienta negra", "varios": "granos de pimienta negra", "cantidad": 10, "unidad": "ud", "compra": ["pimienta-negra", 1] },
+      { "id": "limon", "uno": "limón", "varios": "limones", "cantidad": 1, "unidad": "ud" },
+      { "id": "perejil", "nombre": "perejil fresco", "cantidad": 10, "unidad": "g", "casera": [1, "puñado pequeño", "puñados pequeños"] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El tiempo se cuenta desde que se abren, no por kilos. Si llenas la olla más de dos tercios, los de abajo se pasan y los de arriba no se abren: hazlos en dos tandas.",
+    "molde": "Para 10 personas, dos ollas de 6 litros a la vez."
+  },
+  "pasos": [
+    { "titulo": "Revísalos", "texto": "Extiende {mejillones} en el fregadero. Tira los que tengan la concha rota y los abiertos que no se cierren al darles un golpecito." },
+    { "titulo": "Límpialos", "texto": "Bajo el grifo de agua fría, raspa la concha y arranca las barbas tirando hacia la punta. No los dejes en remojo." },
+    { "titulo": "Prepara el vapor", "texto": "Pon en la olla {vino}, {laurel}, {pimienta} y la piel de medio limón. Tapa y sube el fuego al máximo hasta que hierva: unos 2 minutos." },
+    { "titulo": "Ábrelos", "texto": "Echa los mejillones de golpe, tapa y mantén el fuego fuerte de 3 a 5 minutos. Sacude la olla a mitad de cocción.", "cronos": [{ "min": 3, "que": "Abrir los mejillones" }], "punto": "Casi todos están abiertos." },
+    { "titulo": "Dos minutos más, por seguridad", "texto": "Con la olla tapada y el caldo hirviendo, cuenta 2 minutos desde que se abren. Así la carne llega a 90 °C durante 90 segundos.", "cronos": [{ "min": 2, "que": "Cocción segura" }], "punto": "La carne está firme, opaca y despegada de la concha." },
+    { "titulo": "Cuela y sirve", "texto": "Tira los que sigan cerrados. Cuela el caldo con un paño fino, échalo por encima y reparte {perejil} picado. Sirve con {limon} en gajos." }
+  ],
+  "arreglos": [
+    { "si": "El caldo tiene arena", "haz": "Déjalo reposar 5 minutos y vuelca solo la parte de arriba, pasándola por el paño." },
+    { "si": "Han quedado gomosos", "haz": "Se han pasado de tiempo. Pícalos y mézclalos con mayonesa, arroz o una ensalada." }
+  ],
+  "bebida": { "con": "Vino blanco joven, seco y muy frío.", "sin": "Agua con gas con una rodaja de limón." },
+  "consejos": ["Usa poca agua o vino: los mejillones sueltan su propio caldo.", "Guarda el caldo colado: congelado en cubitos, sirve para un arroz o una sopa de pescado."],
+  "variantes": [
+    { "nombre": "Con salsa marinera", "texto": "Sofríe 100 g de cebolla y 2 dientes de ajo, añade 1 cucharada de harina, 1 cucharadita de pimentón y 200 ml del caldo colado, y cuece 5 minutos. La harina añade gluten." },
+    { "nombre": "Fríos a la vinagreta", "texto": "Quita media concha y pon encima pimiento y cebolla picados con aceite y vinagre. El vinagre de vino lleva sulfitos." }
+  ],
+  "conservacion": { "neveraDias": 2, "congeladorMeses": 3, "texto": "Sin concha y cubiertos con su caldo colado, 2 días en la nevera. Congelados así, 3 meses. No los congeles con la concha." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

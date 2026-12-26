@@ -1,0 +1,24 @@
+{
+  "revision": "2026-12-26",
+  "novedades": [
+    {
+      "fecha": "2026-12-26",
+      "titulo": "Se abre el recetario",
+      "texto": "Las 12 primeras recetas, todas de temporada y por probar, y 30 consejos.",
+      "recetas": [
+        "canelons-de-sant-esteve",
+        "endivias-con-queso-azul",
+        "mejillones-al-vapor",
+        "hummus-de-calabaza",
+        "lentejas-estofadas",
+        "trinxat-de-la-cerdanya",
+        "fricando-amb-bolets",
+        "pollastre-amb-prunes-i-pinyons",
+        "bacalla-a-la-llauna",
+        "manzanas-al-horno",
+        "flan-de-turron",
+        "tortell-de-reis"
+      ]
+    }
+  ]
+}

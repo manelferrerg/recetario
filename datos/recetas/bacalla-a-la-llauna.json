@@ -1,0 +1,100 @@
+{
+  "slug": "bacalla-a-la-llauna",
+  "nombre": "Bacallà a la llauna",
+  "idioma": "ca",
+  "categoria": "segundos",
+  "subcategoria": "pescados",
+  "resumen": "Bacalao enharinado y frito un momento, acabado al horno con ajo, pimentón y vino blanco, con judías blancas.",
+  "principal": "bacalao",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de una bandeja de metal con lomos de bacalao, aceite con pimentón, láminas de ajo y judías blancas" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "un lomo de 200 g por persona" },
+  "tiempo": { "total": 50, "trabajo": 35, "previo": "48 horas de desalado" },
+  "dificultad": "media",
+  "estado": "por-probar",
+  "temporada": [11, 12, 1, 2, 3, 4],
+  "todoElAno": true,
+  "vispera": false,
+  "sinGluten": false,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "48 horas antes, si es salado", "que": "Lávalo bajo el grifo y ponlo en agua fría, con la piel hacia arriba, dentro de la nevera. Cambia el agua cada 8 o 12 horas. Los lomos muy gruesos pueden necesitar 72 horas." },
+    { "cuando": "Antes de cocinar", "que": "Prueba una lasca del centro del lomo más grueso: tiene que estar sabrosa, no salada." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "pescado", "por": "bacalao y caldo de pescado" },
+      { "id": "gluten", "por": "harina de trigo" },
+      { "id": "sulfitos", "por": "vino blanco" }
+    ],
+    "trazas": [
+      { "id": "crustaceos", "por": "caldo de pescado y mostrador de la pescadería" },
+      { "id": "moluscos", "por": "caldo de pescado y mostrador de la pescadería" },
+      { "id": "apio", "por": "caldo envasado" },
+      { "id": "leche", "por": "caldo envasado" }
+    ],
+    "otras": [
+      { "que": "Anisakis", "por": "salar o cocinar mata al parásito, pero no elimina lo que provoca la alergia" },
+      { "que": "Judías blancas", "por": "la alergia a las legumbres es frecuente: se pueden quitar, porque van de guarnición" }
+    ],
+    "noConviene": ["Alergia al pescado o al anisakis", "Celiaquía o alergia al trigo", "Tensión alta: es un plato con sal aunque esté bien desalado"],
+    "cambios": [
+      { "si": "No tomas gluten", "cambia": "Enharina con harina de arroz, la misma cantidad.", "ojo": "Mira que el envase y el pimentón digan «sin gluten»." },
+      { "si": "No tomas alcohol o sulfitos", "cambia": "Cambia el vino por la misma cantidad de caldo y dos cucharaditas de zumo de limón.", "ojo": "El vinagre de vino no sirve: lleva sulfitos. El bacalao también puede llevarlos: pregunta." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "68 °C durante 15 segundos", "texto": "Es la temperatura segura del pescado, en el centro del lomo. Para embarazadas, menores de 5 años, mayores de 65 y defensas bajas, 70 °C durante 2 minutos." },
+    { "titulo": "El desalado, siempre en la nevera", "texto": "Al perder la sal, el bacalao se estropea como cualquier pescado fresco. Ya desalado, cocínalo en un día." },
+    { "titulo": "Aceite caliente", "texto": "Seca muy bien los lomos: el agua hace saltar el aceite. Y aparta la sartén del fuego antes de echar el pimentón y el vino." }
+  ],
+  "herramientas": [
+    { "que": "Bandeja metálica de horno (llauna) de 35 × 25 cm", "siNo": "Fuente de barro o cristal: cuenta 5 minutos más de horno" },
+    { "que": "Sartén honda de 26 cm", "siNo": "Cazuela baja" },
+    { "que": "Termómetro de cocina", "siNo": "Separa dos lascas: el centro tiene que estar blanco, no transparente" }
+  ],
+  "horno": "Horno a 200 °C, calor arriba y abajo, sin ventilador. Con ventilador, a 180 °C.",
+  "partes": [
+    { "titulo": "Bacalao", "ingredientes": [
+      { "id": "bacalao", "nombre": "lomos de bacalao, pesados ya desalados", "corto": "bacalao desalado", "cantidad": 1000, "unidad": "g", "casera": [5, "lomo", "lomos"], "compra": ["bacalao-desalado", 1000] },
+      { "id": "harina", "nombre": "harina de trigo", "cantidad": 60, "unidad": "g", "casera": [6, "cucharada rasa", "cucharadas rasas"], "compra": ["harina-de-trigo", 60] },
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 150, "unidad": "ml", "casera": [0.75, "vaso", "vasos"], "compra": ["aceite-de-oliva", 150] }
+    ] },
+    { "titulo": "Salsa", "ingredientes": [
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 6, "unidad": "ud" },
+      { "id": "pimenton", "nombre": "pimentón dulce", "cantidad": 10, "unidad": "g", "casera": [1, "cucharada colmada", "cucharadas colmadas"], "compra": ["pimenton-dulce", 10] },
+      { "id": "vino", "nombre": "vino blanco seco", "cantidad": 150, "unidad": "ml", "casera": [0.75, "vaso", "vasos"], "compra": ["vino-blanco", 150] },
+      { "id": "caldo", "nombre": "caldo de pescado", "cantidad": 100, "unidad": "ml", "casera": [0.5, "vaso", "vasos"], "compra": ["caldo-de-pescado", 100] },
+      { "id": "perejil", "nombre": "perejil fresco", "cantidad": 10, "unidad": "g", "casera": [1, "puñado pequeño", "puñados pequeños"] }
+    ] },
+    { "titulo": "Guarnición", "ingredientes": [
+      { "id": "judias", "nombre": "judías blancas cocidas y escurridas", "corto": "judías cocidas", "cantidad": 500, "unidad": "g", "casera": [3, "vaso", "vasos"], "compra": ["judias-cocidas", 500] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El horno tarda lo mismo si los lomos van en una sola capa. Lo que manda es el grosor, no el número.",
+    "molde": "Una bandeja de 35 × 25 cm da para 5 lomos. Para 10, dos bandejas, cambiándolas de altura a la mitad.",
+    "sabor": "Pimentón y ajo: para 10, pon una vez y media, no el doble. Sal, ninguna: ya la lleva el bacalao."
+  },
+  "pasos": [
+    { "titulo": "Seca el bacalao", "texto": "Escurre {bacalao} y sécalo muy bien con papel, por los dos lados. Enciende el horno a 200 °C, calor arriba y abajo y sin ventilador, con la bandeja dentro para que se caliente." },
+    { "titulo": "Enharina y fríe", "texto": "Pasa los lomos por {harina} y sacúdelos. Fríelos en la sartén con {aceite} a fuego medio-alto, de 1 a 2 minutos por cara. Pásalos a la bandeja con la piel hacia abajo.", "punto": "Dorados por fuera y todavía crudos en el centro." },
+    { "titulo": "Dora los ajos", "texto": "Cuela el aceite y devuélvelo a la sartén a fuego suave. Dora {ajo} en láminas unos 2 minutos.", "punto": "Color de paja, con los bordes empezando a dorarse." },
+    { "titulo": "Pimentón y vino", "texto": "Aparta la sartén del fuego, echa {pimenton}, remueve 10 segundos y añade {vino} enseguida para que no se queme. Vuelve al fuego 3 minutos y añade {caldo}." },
+    { "titulo": "Hornea", "texto": "Reparte {judias} alrededor del pescado y vierte la salsa por encima. Hornea de 8 a 10 minutos.", "cronos": [{ "min": 8, "que": "Hornear el bacalao" }], "punto": "Las lascas se separan al apretar y el centro marca 68 °C." },
+    { "titulo": "Sirve en la bandeja", "texto": "Echa {perejil} picado y llévalo a la mesa en la misma bandeja." }
+  ],
+  "arreglos": [
+    { "si": "El bacalao sigue salado", "haz": "Si aún está crudo, cúbrelo de leche fría 30 minutos en la nevera y sécalo (añade leche). Si ya está hecho, no sales las judías y añade más." },
+    { "si": "El pimentón se ha quemado", "haz": "Sabe amargo y no tiene arreglo: tira ese aceite y repite el paso de los ajos con aceite limpio." },
+    { "si": "Los lomos se deshacen", "haz": "Están pasados o les diste muchas vueltas. Sírvelos en lascas sobre las judías, con toda la salsa." }
+  ],
+  "bebida": { "con": "Vino blanco con cuerpo, o rosado seco.", "sin": "Agua con gas con limón, o mosto blanco seco." },
+  "consejos": ["Calienta la bandeja vacía en el horno: el bacalao se sigue haciendo por debajo desde el primer minuto.", "Si compras el bacalao ya desalado, pregunta qué día lo pusieron en remojo."],
+  "variantes": [
+    { "nombre": "Con tomate", "texto": "Pon una capa de 300 g de sofrito de tomate debajo del bacalao." },
+    { "nombre": "Con patata", "texto": "Cambia las judías por 600 g de patata en rodajas, cocida o frita antes." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 3, "texto": "Tapado, 3 días en la nevera. Recalienta en el horno a 160 °C, no en el microondas, que lo reseca. Se puede congelar 3 meses, si el bacalao no venía ya congelado." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

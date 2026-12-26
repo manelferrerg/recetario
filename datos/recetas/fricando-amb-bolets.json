@@ -1,0 +1,106 @@
+{
+  "slug": "fricando-amb-bolets",
+  "nombre": "Fricandó amb bolets",
+  "idioma": "ca",
+  "categoria": "segundos",
+  "subcategoria": "carnes",
+  "resumen": "Filetes finos de ternera guisados despacio con setas secas y una picada de almendra. Mejor de un día para otro.",
+  "principal": "ternera",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de una cazuela de fricandó: filetes de ternera en salsa con setas pequeñas y perejil" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "160 g de carne en crudo por persona" },
+  "tiempo": { "total": 165, "trabajo": 55 },
+  "dificultad": "media",
+  "estado": "por-probar",
+  "temporada": [10, 11, 12, 1, 2],
+  "todoElAno": true,
+  "vispera": true,
+  "sinGluten": false,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "Media hora antes", "que": "Pon las setas secas en remojo en agua templada." },
+    { "cuando": "La víspera, si puedes", "que": "Hecho el día antes está mejor: la salsa se asienta. A la nevera antes de dos horas." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "gluten", "por": "harina de trigo" },
+      { "id": "frutos-de-cascara", "por": "almendra de la picada" },
+      { "id": "sulfitos", "por": "vino rancio" }
+    ],
+    "trazas": [
+      { "id": "cacahuetes", "por": "bolsa de almendras" },
+      { "id": "sesamo", "por": "bolsa de almendras" }
+    ],
+    "otras": [
+      { "que": "Setas", "por": "hay personas alérgicas o a las que les sientan mal, también cocinadas" },
+      { "que": "Almendra, tomate y cebolla", "por": "pueden dar reacción a quien tiene alergia a varias frutas y verduras a la vez, aunque estén cocinadas" },
+      { "que": "Carne de ternera", "por": "hay personas alérgicas a la carne de mamífero" }
+    ],
+    "noConviene": ["Celiaquía o alergia al trigo", "Alergia a la almendra o a otros frutos de cáscara", "Quien evite el alcohol: parte del vino se queda en la salsa"],
+    "cambios": [
+      { "si": "No tomas gluten", "cambia": "Pasa la carne por harina de arroz, la misma cantidad.", "ojo": "Mira que el envase diga «sin gluten»." },
+      { "si": "No tomas frutos de cáscara", "cambia": "Haz la picada solo con ajo y perejil, y espesa triturando un cucharón de la propia salsa.", "ojo": "No la cambies por pan frito si alguien evita el gluten." },
+      { "si": "No tomas alcohol o sulfitos", "cambia": "Cambia el vino por la misma cantidad del agua de remojar las setas.", "ojo": "No uses vinagre de vino: también lleva sulfitos." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Setas", "texto": "Usa setas compradas o revisadas por una persona experta. Las silvestres, siempre bien cocidas." },
+    { "titulo": "Carne a 70 °C", "texto": "En este guiso los pasa de sobra. Al recalentar, que hierva y humee por igual." }
+  ],
+  "herramientas": [
+    { "que": "Cazuela baja de 28 cm con tapa", "siNo": "Olla ancha de 5 litros" },
+    { "que": "Sartén de 26 cm", "siNo": "Dora la carne en la propia cazuela, en más tandas" },
+    { "que": "Mortero", "siNo": "Picadora pequeña o batidora, con dos cucharadas de salsa" },
+    { "que": "Paño fino o filtro de café, para el agua de las setas", "siNo": "Papel de cocina dentro de un colador" }
+  ],
+  "partes": [
+    { "titulo": "Carne", "ingredientes": [
+      { "id": "ternera", "nombre": "llata o espaldilla de ternera, en filetes de medio centímetro", "corto": "ternera en filetes", "cantidad": 800, "unidad": "g", "casera": [15, "filete pequeño", "filetes pequeños"], "caseraAprox": true, "compra": ["ternera-en-filetes", 800] },
+      { "id": "harina", "nombre": "harina de trigo", "cantidad": 50, "unidad": "g", "casera": [5, "cucharada rasa", "cucharadas rasas"], "compra": ["harina-de-trigo", 50] },
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 90, "unidad": "ml", "casera": [6, "cucharada", "cucharadas"], "compra": ["aceite-de-oliva", 90] },
+      { "id": "sal", "nombre": "sal", "cantidad": 10, "unidad": "g", "casera": [2, "cucharadita rasa", "cucharaditas rasas"], "ajuste": "prueba" },
+      { "id": "pimienta", "nombre": "pimienta negra molida", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["pimienta-negra", 1] }
+    ] },
+    { "titulo": "Salsa", "ingredientes": [
+      { "id": "setas", "nombre": "moixernons secos (senderuelas)", "corto": "moixernons secos", "cantidad": 30, "unidad": "g", "casera": [2, "puñado", "puñados"], "compra": ["moixernons", 30] },
+      { "id": "agua", "nombre": "agua templada, para el remojo", "corto": "agua templada", "cantidad": 600, "unidad": "ml", "casera": [3, "vaso", "vasos"], "compra": null },
+      { "id": "cebolla", "nombre": "cebolla", "cantidad": 300, "unidad": "g", "casera": [2, "mediana", "medianas"] },
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 2, "unidad": "ud" },
+      { "id": "tomate", "nombre": "tomate maduro", "cantidad": 300, "unidad": "g", "casera": [3, "mediano", "medianos"], "compra": ["tomate-maduro", 300] },
+      { "id": "vino", "nombre": "vino rancio, o blanco seco", "corto": "vino rancio", "cantidad": 150, "unidad": "ml", "casera": [0.75, "vaso", "vasos"], "compra": ["vino-rancio", 150] },
+      { "id": "laurel", "uno": "hoja de laurel", "varios": "hojas de laurel", "cantidad": 1, "unidad": "ud" }
+    ] },
+    { "titulo": "Picada", "ingredientes": [
+      { "id": "almendra", "nombre": "almendras tostadas sin sal", "corto": "almendras tostadas", "cantidad": 30, "unidad": "g", "casera": [25, "almendra", "almendras"], "caseraAprox": true, "compra": ["almendra-tostada", 30] },
+      { "id": "ajo-picada", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 1, "unidad": "ud", "compra": ["ajo", 1] },
+      { "id": "perejil", "nombre": "perejil fresco", "cantidad": 5, "unidad": "g", "casera": [5, "ramita", "ramitas"] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El guiso dura lo mismo; crece el rato de dorar, unos 6 minutos por cada tanda.",
+    "molde": "Para 10 personas, dos cazuelas de 28 cm: los filetes tienen que quedar cubiertos, sin amontonarse.",
+    "sabor": "Sal, pimienta y ajo: pon tres cuartos de lo que toque, prueba y ajusta al final."
+  },
+  "pasos": [
+    { "titulo": "Remoja las setas", "texto": "Cubre {setas} con {agua} y espera 30 minutos. Escúrrelas y guarda el agua, colada con un paño fino.", "cronos": [{ "min": 30, "que": "Remojar las setas" }], "punto": "Están blandas y flexibles." },
+    { "titulo": "Dora la carne", "texto": "Seca {ternera} con papel, sazona con {sal} y {pimienta}, pásala por {harina} y sacude. Dórala en tandas en la sartén con {aceite*2/3}, 1 minuto por cara a fuego medio-alto, y pásala a la cazuela.", "punto": "Dorada por fuera, todavía cruda por dentro." },
+    { "titulo": "Haz el sofrito", "texto": "En la misma sartén, con {aceite*1/3}, cocina {cebolla} y {ajo}, picados, 15 minutos a fuego medio-bajo. Ralla encima {tomate} y sigue 10 minutos.", "cronos": [{ "min": 25, "que": "Sofrito" }], "punto": "Color de miel y sin agua en el fondo." },
+    { "titulo": "Añade el vino", "texto": "Echa {vino} al sofrito, rasca el fondo y deja que hierva 3 minutos. Si quieres la salsa fina, tritúrala ahora." },
+    { "titulo": "Guisa", "texto": "Vuelca el sofrito sobre la carne con {laurel} y el agua de las setas, hasta que cubra. Tapa y cuece 1 hora y cuarto a fuego muy suave. Si baja el líquido, añade agua caliente.", "cronos": [{ "min": 75, "que": "Guisar la ternera" }], "punto": "La carne se corta con el tenedor." },
+    { "titulo": "Añade las setas", "texto": "Échalas escurridas y cuece 15 minutos más, tapado.", "cronos": [{ "min": 15, "que": "Setas en la salsa" }] },
+    { "titulo": "Termina con la picada", "texto": "Machaca {almendra}, {ajo-picada} y {perejil} hasta hacer una pasta. Dilúyela con dos cucharadas de salsa, añádela y cuece 5 minutos destapado. Reposa 10 minutos.", "cronos": [{ "min": 5, "que": "Picada" }, { "min": 10, "que": "Reposo" }], "punto": "La salsa brilla y se agarra a la carne." }
+  ],
+  "arreglos": [
+    { "si": "La carne está dura", "haz": "Le falta tiempo, no se ha pasado. Añade medio vaso de agua caliente y sigue 20 minutos más a fuego muy suave." },
+    { "si": "La salsa está clara", "haz": "Saca la carne, sube el fuego y deja que reduzca 5 minutos." },
+    { "si": "Sabe a tierra", "haz": "El agua de las setas llevaba arenilla. Cuela la salsa y vuelve a poner la carne y las setas limpias." }
+  ],
+  "bebida": { "con": "Vino tinto con crianza, sin mucho peso.", "sin": "Mosto tinto, servido fresco." },
+  "consejos": ["Pide en la carnicería «filetes para fricandó»: ya saben qué corte y qué grosor.", "El agua de remojar las setas es medio guiso: no la tires."],
+  "variantes": [
+    { "nombre": "Con setas frescas", "texto": "Usa 300 g de setas frescas, salteadas aparte 5 minutos, y 500 ml de caldo en lugar del agua del remojo. Mira que el caldo no lleve apio, leche o gluten si alguien los evita." },
+    { "nombre": "Con avellana", "texto": "Haz la picada con avellana tostada en lugar de almendra. Es otro fruto de cáscara." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 3, "texto": "En un recipiente cerrado, cubierto de salsa: 3 días en la nevera o 3 meses en el congelador. Recalienta a fuego suave hasta que hierva." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

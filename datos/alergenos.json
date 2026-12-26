@@ -1,0 +1,16 @@
+[
+  { "id": "gluten", "nombre": "Gluten" },
+  { "id": "crustaceos", "nombre": "Crustáceos" },
+  { "id": "huevo", "nombre": "Huevo" },
+  { "id": "pescado", "nombre": "Pescado" },
+  { "id": "cacahuetes", "nombre": "Cacahuetes" },
+  { "id": "soja", "nombre": "Soja" },
+  { "id": "leche", "nombre": "Leche" },
+  { "id": "frutos-de-cascara", "nombre": "Frutos de cáscara" },
+  { "id": "apio", "nombre": "Apio" },
+  { "id": "mostaza", "nombre": "Mostaza" },
+  { "id": "sesamo", "nombre": "Sésamo" },
+  { "id": "sulfitos", "nombre": "Sulfitos" },
+  { "id": "altramuces", "nombre": "Altramuces" },
+  { "id": "moluscos", "nombre": "Moluscos" }
+]

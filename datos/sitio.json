@@ -1,0 +1,13 @@
+{
+  "nombre": "Recetario",
+  "lema": "Recetas para cocinar en casa",
+  "descripcion": "Recetas caseras para cinco personas, con las cantidades que se ajustan solas, lista de la compra, avisos de alérgenos y modo cocina para el móvil.",
+  "direccion": "https://manelferrerg.github.io/recetario/",
+  "base": "/recetario/",
+  "inicio": "2026-12-26",
+  "bancosDeFotos": [
+    { "nombre": "Unsplash", "web": "https://unsplash.com/es", "buscar": "https://unsplash.com/es/s/fotos/NOMBRE-DEL-PLATO?license=free", "licencia": "https://unsplash.com/es/licencia", "nota": "Uso libre y sin obligación de citar. No valen las marcadas con «+» (Unsplash+), que son de pago." },
+    { "nombre": "Pexels", "web": "https://www.pexels.com/es-es/", "buscar": "https://www.pexels.com/es-es/buscar/NOMBRE-DEL-PLATO/", "licencia": "https://www.pexels.com/es-es/license/", "nota": "Uso libre y sin obligación de citar." },
+    { "nombre": "Pixabay", "web": "https://pixabay.com/es/", "buscar": "https://pixabay.com/es/images/search/NOMBRE-DEL-PLATO/", "licencia": "https://pixabay.com/es/service/license-summary/", "nota": "Uso libre y sin obligación de citar. Descarta las que lleven la etiqueta «AI» y las patrocinadas." }
+  ]
+}

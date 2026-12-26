@@ -1,0 +1,104 @@
+{
+  "slug": "pollastre-amb-prunes-i-pinyons",
+  "nombre": "Pollastre amb prunes i pinyons",
+  "idioma": "ca",
+  "categoria": "segundos",
+  "subcategoria": "aves",
+  "resumen": "Pollo a la cazuela con ciruelas pasas, piñones y vino rancio: el guiso dulce y salado de las fiestas.",
+  "principal": "pollo",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de una cazuela con muslos de pollo dorados, ciruelas pasas y piñones" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "un pollo grande en octavos" },
+  "tiempo": { "total": 120, "trabajo": 40 },
+  "dificultad": "media",
+  "estado": "por-probar",
+  "temporada": [11, 12, 1, 2],
+  "todoElAno": true,
+  "vispera": true,
+  "sinGluten": true,
+  "sinLactosa": true,
+  "antelacion": [
+    { "cuando": "Si el pollo está congelado", "que": "Descongélalo en la nevera, dentro de un recipiente: un pollo entero necesita un día." },
+    { "cuando": "La víspera, si quieres", "que": "El guiso aguanta bien de un día para otro. Tuesta y añade los piñones al recalentar, para que crujan." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "sulfitos", "por": "vino rancio" }
+    ],
+    "trazas": [
+      { "id": "frutos-de-cascara", "por": "bolsa de piñones" },
+      { "id": "cacahuetes", "por": "bolsa de piñones" },
+      { "id": "sesamo", "por": "bolsa de piñones" },
+      { "id": "apio", "por": "caldo envasado" },
+      { "id": "gluten", "por": "caldo envasado y pimienta molida" },
+      { "id": "leche", "por": "caldo envasado" }
+    ],
+    "otras": [
+      { "que": "Piñones", "por": "no están entre los 14 de declaración obligatoria, pero pueden dar reacciones graves" },
+      { "que": "Ciruela", "por": "es de la familia del melocotón y la manzana; seca o cocinada también puede dar reacción" },
+      { "que": "Tomate y cebolla", "por": "pueden dar reacción a quien tiene alergia a varias verduras y frutas a la vez" }
+    ],
+    "noConviene": ["Alergia a los piñones", "Alergia al melocotón, la ciruela o la manzana", "Sensibilidad a los sulfitos"],
+    "cambios": [
+      { "si": "No tomas piñones", "cambia": "Quítalos sin más: el plato no los necesita para salir bien.", "ojo": "No los cambies por almendras o avellanas: son otro alérgeno." },
+      { "si": "No tomas ciruela", "cambia": "Pon la mitad de peso en pasas de uva.", "ojo": "Los orejones no sirven: el albaricoque es de la misma familia que la ciruela. Y mira si las pasas llevan sulfitos." },
+      { "si": "No tomas alcohol o sulfitos", "cambia": "Cambia el vino por la misma cantidad de caldo y una cucharadita de zumo de limón.", "ojo": "Las ciruelas pasas también pueden llevar sulfitos: mira la bolsa." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Pollo a 74 °C", "texto": "Pincha el termómetro en la parte más gruesa del muslo, sin tocar el hueso. Nunca lo sirvas por debajo, ni rosado junto al hueso." },
+    { "titulo": "No laves el pollo crudo", "texto": "El agua salpica bacterias por el fregadero. Sécalo con papel de cocina y tira el papel. Lava la tabla y el cuchillo antes de tocar nada más." },
+    { "titulo": "Huesos de ciruela", "texto": "Aunque la bolsa diga «sin hueso», repásalas con los dedos si hay niños." }
+  ],
+  "herramientas": [
+    { "que": "Cazuela baja de 30 cm con tapa", "siNo": "Dos cazuelas de 24 cm" },
+    { "que": "Termómetro de cocina", "siNo": "Pincha el muslo: el jugo tiene que salir transparente. Es menos fiable" },
+    { "que": "Sartén pequeña, para los piñones", "siNo": "Tuéstalos en la cazuela antes de empezar y resérvalos" }
+  ],
+  "partes": [
+    { "titulo": "Pollo", "ingredientes": [
+      { "id": "pollo", "nombre": "pollo en octavos, con hueso y piel", "corto": "pollo en octavos", "cantidad": 1800, "unidad": "g", "casera": [1, "pollo grande", "pollos grandes"], "compra": ["pollo-troceado", 1800] },
+      { "id": "sal", "nombre": "sal", "cantidad": 12, "unidad": "g", "casera": [2, "cucharadita", "cucharaditas"], "ajuste": "prueba" },
+      { "id": "pimienta", "nombre": "pimienta negra molida", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["pimienta-negra", 1] },
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 45, "unidad": "ml", "casera": [3, "cucharada", "cucharadas"], "compra": ["aceite-de-oliva", 45] }
+    ] },
+    { "titulo": "Salsa", "ingredientes": [
+      { "id": "cebolla", "nombre": "cebolla", "cantidad": 350, "unidad": "g", "casera": [2, "grande", "grandes"] },
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 4, "unidad": "ud" },
+      { "id": "tomate", "nombre": "tomate maduro", "cantidad": 250, "unidad": "g", "casera": [2, "mediano", "medianos"], "compra": ["tomate-maduro", 250] },
+      { "id": "canela", "uno": "rama pequeña de canela", "varios": "ramas pequeñas de canela", "cantidad": 1, "unidad": "ud", "compra": ["canela-en-rama", 1] },
+      { "id": "laurel", "uno": "hoja de laurel", "varios": "hojas de laurel", "cantidad": 1, "unidad": "ud" },
+      { "id": "vino", "nombre": "vino rancio, o blanco seco", "corto": "vino rancio", "cantidad": 150, "unidad": "ml", "casera": [0.75, "vaso", "vasos"], "compra": ["vino-rancio", 150] },
+      { "id": "caldo", "nombre": "caldo de pollo", "cantidad": 300, "unidad": "ml", "casera": [1.5, "vaso", "vasos"], "compra": ["caldo-de-pollo", 300] },
+      { "id": "ciruelas", "nombre": "ciruelas pasas sin hueso", "corto": "ciruelas pasas", "cantidad": 150, "unidad": "g", "casera": [18, "ciruela", "ciruelas"], "caseraAprox": true, "compra": ["ciruelas-pasas", 150] },
+      { "id": "pinones", "nombre": "piñones", "cantidad": 40, "unidad": "g", "casera": [4, "cucharada", "cucharadas"] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El guiso dura lo mismo. Con dos pollos, dora en cuatro tandas: 20 minutos más.",
+    "molde": "Para 10 personas, dos cazuelas de 30 cm. El pollo tiene que caber en una sola capa.",
+    "sabor": "Sal, ajo y canela: no los dobles. Pon tres cuartos de lo que toque y prueba."
+  },
+  "pasos": [
+    { "titulo": "Dora el pollo", "texto": "Seca {pollo} con papel y sazona con {sal} y {pimienta}. Dóralo en la cazuela con {aceite} a fuego medio-alto, en dos tandas de 5 o 6 minutos, empezando por la piel. Sácalo.", "punto": "La piel está dorada y se despega sola del fondo." },
+    { "titulo": "Haz el sofrito", "texto": "En la misma grasa, cocina {cebolla} en tiras finas y {ajo} enteros, 20 minutos a fuego medio-bajo. Ralla encima {tomate}, añade {canela} y {laurel}, y sigue 8 minutos.", "cronos": [{ "min": 28, "que": "Sofrito" }], "punto": "La cebolla está dorada y casi deshecha." },
+    { "titulo": "Añade el vino", "texto": "Echa {vino}, rasca el fondo y deja que hierva 3 minutos." },
+    { "titulo": "Guisa", "texto": "Devuelve el pollo con su jugo y añade {caldo} caliente. Tapa y cuece 45 minutos a fuego suave, dándole la vuelta a la mitad. Si es pollo de corral, de 60 a 75 minutos.", "cronos": [{ "min": 45, "que": "Guisar el pollo" }], "punto": "74 °C en la parte más gruesa del muslo, sin tocar el hueso." },
+    { "titulo": "Tuesta los piñones", "texto": "Mientras, remueve {pinones} en una sartén sin aceite, a fuego medio, 2 o 3 minutos. Sácalos enseguida de la sartén.", "punto": "Color de galleta. Se queman en segundos: no te vayas." },
+    { "titulo": "Ciruelas y piñones", "texto": "Añade {ciruelas} y los piñones, y cuece 10 minutos destapado. Quita el laurel y la canela.", "cronos": [{ "min": 10, "que": "Ciruelas en la salsa" }], "punto": "La salsa cubre la cuchara y las ciruelas están hinchadas." },
+    { "titulo": "Reposa", "texto": "Tapa y espera 10 minutos fuera del fuego antes de servir.", "cronos": [{ "min": 10, "que": "Reposo" }] }
+  ],
+  "arreglos": [
+    { "si": "La salsa está muy líquida", "haz": "Saca el pollo y reduce la salsa 5 minutos a fuego fuerte." },
+    { "si": "Está demasiado dulce", "haz": "Añade una cucharadita de zumo de limón y una pizca de sal." },
+    { "si": "La pechuga ha quedado seca", "haz": "Desmenúzala y déjala 5 minutos en la salsa. La próxima vez, añádela 20 minutos después que los muslos." }
+  ],
+  "bebida": { "con": "Vino tinto joven y afrutado, o cava rosado.", "sin": "Mosto tinto con una rodaja de naranja." },
+  "consejos": ["Pide el pollo «a octavos» y con la piel: protege la carne y da sabor.", "Si quedan sobras, deshuésalas y pícalas: son un buen relleno de canelones."],
+  "variantes": [
+    { "nombre": "Con orejones", "texto": "Cambia la mitad de las ciruelas por orejones de albaricoque. Suelen llevar sulfitos." },
+    { "nombre": "Solo con muslos", "texto": "Usa 1,6 kg de muslos y contramuslos con hueso: quedan más jugosos y perdonan 10 minutos de más." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 3, "texto": "Con su salsa y tapado, 3 días en la nevera o 3 meses en el congelador. Recalienta hasta 74 °C en el centro de la pieza." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

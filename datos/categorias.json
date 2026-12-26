@@ -1,0 +1,29 @@
+[
+  { "id": "aperitivos", "nombre": "Aperitivos", "icono": "aperitivo", "sub": [
+    { "id": "frios", "nombre": "Fríos", "icono": "copo" },
+    { "id": "calientes", "nombre": "Calientes", "icono": "llama" },
+    { "id": "para-untar", "nombre": "Para untar", "icono": "untar" } ] },
+  { "id": "primeros", "nombre": "Primeros platos", "icono": "cuenco", "sub": [
+    { "id": "ensaladas", "nombre": "Ensaladas", "icono": "hoja" },
+    { "id": "sopas-y-cremas", "nombre": "Sopas y cremas", "icono": "sopa" },
+    { "id": "verduras", "nombre": "Verduras", "icono": "zanahoria" },
+    { "id": "legumbres", "nombre": "Legumbres", "icono": "legumbre" },
+    { "id": "arroces", "nombre": "Arroces", "icono": "arroz" },
+    { "id": "pasta", "nombre": "Pasta", "icono": "pasta" } ] },
+  { "id": "segundos", "nombre": "Segundos platos", "icono": "cubiertos", "sub": [
+    { "id": "carnes", "nombre": "Carnes", "icono": "carne" },
+    { "id": "aves", "nombre": "Aves", "icono": "muslo" },
+    { "id": "pescados", "nombre": "Pescados", "icono": "pescado" },
+    { "id": "mariscos", "nombre": "Mariscos", "icono": "concha" },
+    { "id": "huevos", "nombre": "Huevos", "icono": "huevo" } ] },
+  { "id": "postres", "nombre": "Postres", "icono": "pastel", "sub": [
+    { "id": "fruta", "nombre": "Fruta", "icono": "manzana" },
+    { "id": "cremas", "nombre": "Cremas", "icono": "flan" },
+    { "id": "tartas-y-bizcochos", "nombre": "Tartas y bizcochos", "icono": "tarta" },
+    { "id": "helados", "nombre": "Helados", "icono": "helado" } ] },
+  { "id": "basicos", "nombre": "Básicos", "icono": "cazo", "sub": [
+    { "id": "caldos", "nombre": "Caldos", "icono": "olla" },
+    { "id": "salsas", "nombre": "Salsas", "icono": "salsera" },
+    { "id": "sofritos", "nombre": "Sofritos", "icono": "sarten" },
+    { "id": "masas", "nombre": "Masas", "icono": "rodillo" } ] }
+]

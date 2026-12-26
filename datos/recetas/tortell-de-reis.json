@@ -1,0 +1,117 @@
+{
+  "slug": "tortell-de-reis",
+  "nombre": "Tortell de Reis",
+  "idioma": "ca",
+  "categoria": "postres",
+  "subcategoria": "tartas-y-bizcochos",
+  "resumen": "El roscón del 6 de enero: masa tierna de brioche con agua de azahar, rellena de mazapán y con fruta confitada.",
+  "principal": "harina de fuerza",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de un tortell de Reis redondo, con fruta confitada de colores y azúcar" },
+  "raciones": { "base": 10, "unidad": "raciones", "nota": "un roscón de 30 cm", "molde": true },
+  "tiempo": { "total": 330, "trabajo": 70 },
+  "dificultad": "dificil",
+  "estado": "por-probar",
+  "temporada": [12, 1],
+  "dias": ["01-05"],
+  "vispera": true,
+  "sinGluten": false,
+  "sinLactosa": false,
+  "antelacion": [
+    { "cuando": "Dos horas antes", "que": "Saca de la nevera los huevos y la mantequilla: la masa sube mejor si todo está templado." },
+    { "cuando": "La víspera", "que": "Hornéalo el día 5 por la tarde. O deja la primera subida toda la noche en la nevera, con la masa tapada, y sigue por la mañana." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "gluten", "por": "harina de fuerza" },
+      { "id": "huevo", "por": "masa y barniz" },
+      { "id": "leche", "por": "leche y mantequilla" },
+      { "id": "frutos-de-cascara", "por": "almendra del mazapán" }
+    ],
+    "trazas": [
+      { "id": "sulfitos", "por": "la fruta confitada suele llevarlos" },
+      { "id": "cacahuetes", "por": "bolsa de almendra molida" },
+      { "id": "sesamo", "por": "bolsa de almendra molida" }
+    ],
+    "otras": [
+      { "que": "Fruta confitada", "por": "la cereza, la ciruela y la pera confitadas pueden dar reacción a quien tiene alergia a la fruta con hueso o con pepitas" },
+      { "que": "Naranja y limón", "por": "los cítricos dan reacciones a algunas personas" },
+      { "que": "Haba seca", "por": "es peligrosa para quien tiene favismo: no se come" }
+    ],
+    "noConviene": ["Celiaquía o alergia al trigo", "Alergia al huevo, a la leche o a la almendra"],
+    "cambios": [
+      { "si": "No tomas frutos de cáscara", "cambia": "Hazlo sin relleno y adórnalo solo con fruta y azúcar.", "ojo": "Si lo rellenas de nata, va a la nevera y añade más leche." },
+      { "si": "No tomas lactosa", "cambia": "Leche y mantequilla «sin lactosa».", "ojo": "Siguen siendo leche: no sirven para una alergia a la leche." },
+      { "si": "No tomas gluten", "cambia": "Aquí no basta con cambiar la harina: necesita otra receta.", "ojo": "La espelta y el kamut también llevan gluten." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Figurita y haba", "texto": "Avisa a todos antes de cortar: son un peligro de atragantamiento, sobre todo para menores de 5 años. Mejor ponlas envueltas en papel de horno y por debajo, cuando el roscón ya esté frío." },
+    { "titulo": "No pruebes la masa cruda", "texto": "Lleva harina y huevo crudos." },
+    { "titulo": "Barniz de huevo", "texto": "Barniza antes de hornear, nunca después: así el huevo se cuece." }
+  ],
+  "herramientas": [
+    { "que": "Bandeja de horno de 40 × 30 cm con papel", "siNo": "La placa del horno, forrada" },
+    { "que": "Aro o cuenco de 12 cm, engrasado por fuera", "siNo": "Un vaso ancho que aguante el horno: sirve para que no se cierre el agujero" },
+    { "que": "Robot amasador", "siNo": "A mano: 15 minutos de amasado con 2 descansos de 5" },
+    { "que": "Rejilla para enfriar", "siNo": "La rejilla del horno sobre dos vasos" }
+  ],
+  "horno": "Horno a 180 °C, calor arriba y abajo, sin ventilador. Con ventilador, a 160 °C.",
+  "partes": [
+    { "titulo": "Masa", "ingredientes": [
+      { "id": "harina", "nombre": "harina de fuerza", "cantidad": 400, "unidad": "g", "casera": [3, "vaso colmado", "vasos colmados"], "caseraAprox": true, "compra": ["harina-de-fuerza", 400] },
+      { "id": "leche", "nombre": "leche entera, templada", "corto": "leche templada", "cantidad": 120, "unidad": "ml", "casera": [8, "cucharada", "cucharadas"], "compra": ["leche-entera", 120] },
+      { "id": "levadura", "nombre": "levadura fresca de panadería", "corto": "levadura fresca", "cantidad": 20, "unidad": "g", "casera": [0.75, "cubito", "cubitos"], "caseraAprox": true, "compra": ["levadura-fresca", 20] },
+      { "id": "huevo", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "cantidad": 2, "unidad": "ud" },
+      { "id": "azucar", "nombre": "azúcar blanco", "corto": "azúcar", "cantidad": 70, "unidad": "g", "casera": [5, "cucharada", "cucharadas"] },
+      { "id": "mantequilla", "nombre": "mantequilla sin sal, blanda", "corto": "mantequilla blanda", "cantidad": 70, "unidad": "g", "casera": [5, "cucharada", "cucharadas"] },
+      { "id": "azahar", "nombre": "agua de azahar", "cantidad": 20, "unidad": "ml", "casera": [4, "cucharadita", "cucharaditas"], "compra": ["agua-de-azahar", 20] },
+      { "id": "naranja", "uno": "naranja", "varios": "naranjas", "nota": "solo la piel rallada", "cantidad": 1, "unidad": "ud" },
+      { "id": "limon", "uno": "limón", "varios": "limones", "nota": "solo la piel rallada", "cantidad": 1, "unidad": "ud" },
+      { "id": "sal", "nombre": "sal", "cantidad": 6, "unidad": "g", "casera": [1, "cucharadita", "cucharaditas"] }
+    ] },
+    { "titulo": "Mazapán", "ingredientes": [
+      { "id": "almendra", "nombre": "almendra molida", "cantidad": 150, "unidad": "g", "casera": [1.5, "vaso", "vasos"], "compra": ["almendra-molida", 150] },
+      { "id": "azucar-glas", "nombre": "azúcar glas", "cantidad": 150, "unidad": "g", "casera": [1.25, "vaso", "vasos"] },
+      { "id": "agua", "nombre": "agua", "cantidad": 35, "unidad": "ml", "casera": [7, "cucharadita", "cucharaditas"], "compra": null }
+    ] },
+    { "titulo": "Adorno", "ingredientes": [
+      { "id": "huevo-barniz", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "nota": "para barnizar", "cantidad": 1, "unidad": "ud", "compra": ["huevo", 1] },
+      { "id": "fruta", "nombre": "fruta confitada variada", "corto": "fruta confitada", "cantidad": 100, "unidad": "g", "casera": [10, "trozo", "trozos"], "caseraAprox": true, "compra": ["fruta-confitada", 100] },
+      { "id": "azucar-adorno", "nombre": "azúcar blanco, para el adorno", "corto": "azúcar", "cantidad": 40, "unidad": "g", "casera": [3, "cucharada", "cucharadas"], "compra": ["azucar", 40] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "Las subidas no van por reloj: mira que la masa doble. Un roscón más pequeño se hornea en unos 18 minutos.",
+    "molde": "Para 20 raciones, haz dos roscones de 30 cm, cada uno en su bandeja, y hornéalos uno detrás de otro.",
+    "sabor": "Levadura: si doblas la masa, pon una vez y media, no el doble."
+  },
+  "pasos": [
+    { "titulo": "Despierta la levadura", "texto": "Deshaz {levadura} en {leche*2/3} (a unos 30 °C) y mezcla con {harina*1/4}. Tapa y espera 30 minutos en un sitio templado.", "cronos": [{ "min": 30, "que": "Primera masa" }], "punto": "Está hinchada y llena de burbujas." },
+    { "titulo": "Haz la masa", "texto": "Mezcla {harina*3/4}, {azucar}, {sal} y la piel rallada de {naranja} y {limon}. Añade {huevo}, {leche*1/3}, {azahar} y la primera masa. Amasa 5 minutos." },
+    { "titulo": "Añade la mantequilla", "texto": "Incorpora {mantequilla} en tres veces y amasa de 10 a 12 minutos más. No añadas harina aunque se pegue un poco.", "cronos": [{ "min": 10, "que": "Amasar" }], "punto": "Lisa y elástica: un trozo se estira hasta dejar pasar la luz sin romperse." },
+    { "titulo": "Primera subida", "texto": "Tapa el cuenco y espera de 1 hora y media a 2 horas, entre 24 y 28 °C.", "cronos": [{ "min": 90, "que": "Primera subida" }], "punto": "Ha doblado su tamaño. Manda el volumen, no el reloj." },
+    { "titulo": "Haz el mazapán", "texto": "Mezcla {almendra}, {azucar-glas} y {agua} hasta que ligue. Haz un cordón de 70 cm y guárdalo en la nevera, envuelto.", "punto": "Se moldea como la plastilina y no se agrieta." },
+    { "titulo": "Forma el roscón", "texto": "Aplasta la masa y estírala en un rectángulo de 75 × 14 cm. Pon el mazapán a lo largo, cierra bien y haz el aro sobre la bandeja, con la unión hacia abajo y el cuenco engrasado en el centro." },
+    { "titulo": "Segunda subida", "texto": "Tapa con un paño y espera de 45 a 60 minutos. Enciende el horno a 180 °C, calor arriba y abajo y sin ventilador, 20 minutos antes de acabar.", "cronos": [{ "min": 45, "que": "Segunda subida" }], "punto": "Al tocarlo con el dedo, la marca vuelve despacio." },
+    { "titulo": "Adorna", "texto": "Barniza con {huevo-barniz}, batido, sin que gotee. Reparte {fruta} y {azucar-adorno} mojado con unas gotas de agua." },
+    { "titulo": "Hornea", "texto": "Mete el roscón de 22 a 26 minutos, en la altura baja del horno. Si a los 15 minutos ya está dorado, tápalo con papel de aluminio.", "cronos": [{ "min": 15, "que": "Mirar el color" }, { "min": 22, "que": "Hornear el roscón" }], "punto": "Dorado intenso; la masa, pinchada fuera del mazapán, marca entre 88 y 91 °C." },
+    { "titulo": "Enfría", "texto": "Pásalo a la rejilla y espera 1 hora antes de cortarlo.", "cronos": [{ "min": 60, "que": "Enfriar el roscón" }] }
+  ],
+  "arreglos": [
+    { "si": "La masa no sube", "haz": "Hace frío: métela en el horno apagado con un cazo de agua caliente al lado y dale una hora más. Si no se mueve, la levadura estaba muerta." },
+    { "si": "Se abre por un lado", "haz": "El cierre no estaba abajo o le faltó segunda subida. Tapa la grieta con fruta y azúcar." },
+    { "si": "Ha quedado seco", "haz": "Corta rebanadas, tuéstalas un poco y sírvelas con chocolate caliente." },
+    { "si": "Se ha cerrado el agujero", "haz": "Hazlo más grande la próxima vez: al hornear crece hacia dentro." }
+  ],
+  "bebida": { "con": "Cava semiseco, o vino dulce.", "sin": "Chocolate a la taza (mira si lleva leche o gluten), o leche caliente." },
+  "consejos": ["Pesa la harina: con vasos, la masa cambia mucho.", "La fruta confitada se quema menos si la pones a mitad de horno: añádela a los 10 minutos."],
+  "variantes": [
+    { "nombre": "Sin relleno", "texto": "Quita el mazapán y haz el aro con la masa sola. Hornea de 18 a 22 minutos." },
+    { "nombre": "De nata", "texto": "Ábrelo cuando esté frío y rellena con 500 ml de nata montada. A la nevera, y se come en el día." },
+    { "nombre": "Con levadura seca", "texto": "Cambia la levadura fresca por 7 g de levadura seca de panadería." }
+  ],
+  "conservacion": { "neveraDias": 0, "congeladorMeses": 1, "texto": "Bien envuelto, a temperatura ambiente, está tierno 1 día y bueno 2. Congelado en rebanadas el mismo día, 1 mes. El de nata, siempre en la nevera y en el día." },
+  "sinContrastar": ["El tiempo de congelador del roscón (1 mes) es orientativo: no lo he encontrado en una tabla oficial."],
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

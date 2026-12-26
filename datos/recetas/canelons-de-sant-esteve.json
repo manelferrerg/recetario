@@ -1,0 +1,117 @@
+{
+  "slug": "canelons-de-sant-esteve",
+  "nombre": "Canelons de Sant Esteve",
+  "idioma": "ca",
+  "categoria": "primeros",
+  "subcategoria": "pasta",
+  "resumen": "Los canelones del 26 de diciembre: carne asada con cebolla, bechamel y queso gratinado. También con el asado que sobró.",
+  "principal": "cerdo",
+  "imagen": { "tipo": "dibujo", "alt": "Dibujo de una fuente de canelones gratinados con bechamel y queso dorado" },
+  "raciones": { "base": 5, "unidad": "personas", "nota": "4 canelones por persona" },
+  "tiempo": { "total": 165, "trabajo": 80 },
+  "dificultad": "media",
+  "estado": "por-probar",
+  "temporada": [11, 12, 1, 2],
+  "dias": ["12-26"],
+  "vispera": true,
+  "sinGluten": false,
+  "sinLactosa": false,
+  "antelacion": [
+    { "cuando": "La víspera", "que": "Puedes asar y picar la carne, o dejarlos montados en la fuente con la bechamel, tapados y en la nevera. El horno, al día siguiente." },
+    { "cuando": "Si usas asado que sobró", "que": "Necesitas unos 500 g de carne asada sin huesos, con su cebolla. Que lleve en la nevera 2 días como mucho. Empieza por el paso 4." }
+  ],
+  "alergenos": {
+    "lleva": [
+      { "id": "gluten", "por": "placas de canelones y harina" },
+      { "id": "leche", "por": "bechamel, mantequilla y queso" },
+      { "id": "sulfitos", "por": "vino rancio" }
+    ],
+    "trazas": [
+      { "id": "huevo", "por": "muchas placas llevan huevo, y algunos quesos lisozima, que sale del huevo" },
+      { "id": "soja", "por": "placas de canelones" },
+      { "id": "mostaza", "por": "placas de canelones" },
+      { "id": "apio", "por": "caldo envasado" }
+    ],
+    "otras": [
+      { "que": "Tomate, zanahoria y cebolla", "por": "pueden dar reacción a quien tiene alergia a varias verduras y frutas a la vez, aunque estén cocinadas" },
+      { "que": "Carne de cerdo y de ternera", "por": "hay personas alérgicas a la carne de mamífero" }
+    ],
+    "noConviene": ["Celiaquía o alergia al trigo", "Alergia a la leche o intolerancia a la lactosa", "Quien no coma cerdo"],
+    "cambios": [
+      { "si": "No tomas gluten", "cambia": "Placas sin gluten, y 60 g de maicena en lugar de la harina.", "ojo": "La pasta sin gluten puede llevar huevo, soja o altramuz: mira el paquete." },
+      { "si": "No tomas lactosa", "cambia": "Leche, mantequilla y queso «sin lactosa».", "ojo": "Siguen siendo leche: no sirven para una alergia a la leche." },
+      { "si": "Tienes alergia a la leche", "cambia": "Haz la salsa con aceite en vez de mantequilla y caldo en vez de leche, y gratina con pan rallado.", "ojo": "Mira que el caldo no lleve apio ni leche. El pan rallado lleva gluten." }
+    ]
+  },
+  "precauciones": [
+    { "titulo": "Relleno a 74 °C", "texto": "El relleno de carne picada tiene que llegar a 74 °C en el centro del canelón, tanto recién hecho como recalentado. Pincha el termómetro por un extremo." },
+    { "titulo": "Enfría rápido", "texto": "Si los dejas para mañana, el relleno y la bechamel van a la nevera antes de dos horas, en recipientes bajos." },
+    { "titulo": "Embarazadas, menores de 5 años, mayores de 65 y defensas bajas", "texto": "Sin queso en crudo por encima al servir: solo el gratinado. Y el centro, a 74 °C comprobados." }
+  ],
+  "herramientas": [
+    { "que": "Cazuela ancha de 28 cm con tapa", "siNo": "Olla baja de 5 litros" },
+    { "que": "Picadora o robot", "siNo": "Pica muy fino con el cuchillo: queda más rústico" },
+    { "que": "Cazo de 2 litros y varillas", "siNo": "Cuchara de madera, y batidora si salen grumos" },
+    { "que": "Fuente de horno de 35 × 25 cm", "siNo": "Dos fuentes de 25 × 18 cm" }
+  ],
+  "horno": "Horno a 200 °C, calor arriba y abajo, sin ventilador. Con ventilador, a 180 °C. Al final, grill.",
+  "partes": [
+    { "titulo": "Relleno", "ingredientes": [
+      { "id": "lomo", "nombre": "cabeza de lomo de cerdo", "cantidad": 350, "unidad": "g", "casera": [1, "trozo grande", "trozos grandes"], "compra": ["lomo-de-cerdo", 350] },
+      { "id": "ternera", "nombre": "ternera para asar", "cantidad": 200, "unidad": "g", "casera": [1, "trozo pequeño", "trozos pequeños"], "compra": ["ternera-para-asar", 200] },
+      { "id": "pollo", "nombre": "contramuslo de pollo sin hueso ni piel", "corto": "contramuslo de pollo", "cantidad": 250, "unidad": "g", "casera": [2, "contramuslo", "contramuslos"], "compra": ["contramuslo-de-pollo", 250] },
+      { "id": "aceite", "nombre": "aceite de oliva virgen extra", "corto": "aceite", "cantidad": 45, "unidad": "ml", "casera": [3, "cucharada", "cucharadas"], "compra": ["aceite-de-oliva", 45] },
+      { "id": "cebolla", "nombre": "cebolla", "cantidad": 250, "unidad": "g", "casera": [1, "grande", "grandes"] },
+      { "id": "zanahoria", "nombre": "zanahoria", "cantidad": 100, "unidad": "g", "casera": [1, "grande", "grandes"] },
+      { "id": "ajo", "uno": "diente de ajo", "varios": "dientes de ajo", "cantidad": 3, "unidad": "ud" },
+      { "id": "tomate", "nombre": "tomate maduro", "cantidad": 150, "unidad": "g", "casera": [1, "grande", "grandes"], "compra": ["tomate-maduro", 150] },
+      { "id": "vino", "nombre": "vino rancio, o blanco seco", "corto": "vino rancio", "cantidad": 75, "unidad": "ml", "casera": [5, "cucharada", "cucharadas"], "compra": ["vino-rancio", 75] },
+      { "id": "caldo", "nombre": "caldo de pollo", "cantidad": 200, "unidad": "ml", "casera": [1, "vaso", "vasos"], "compra": ["caldo-de-pollo", 200] },
+      { "id": "laurel", "uno": "hoja de laurel", "varios": "hojas de laurel", "cantidad": 1, "unidad": "ud" },
+      { "id": "sal", "nombre": "sal", "cantidad": 8, "unidad": "g", "casera": [1.5, "cucharadita", "cucharaditas"], "ajuste": "prueba" },
+      { "id": "pimienta", "nombre": "pimienta negra molida", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["pimienta-negra", 1] }
+    ] },
+    { "titulo": "Bechamel", "ingredientes": [
+      { "id": "mantequilla", "nombre": "mantequilla sin sal", "corto": "mantequilla", "cantidad": 80, "unidad": "g", "casera": [6, "cucharada", "cucharadas"] },
+      { "id": "harina", "nombre": "harina de trigo", "cantidad": 80, "unidad": "g", "casera": [8, "cucharada rasa", "cucharadas rasas"], "compra": ["harina-de-trigo", 80] },
+      { "id": "leche", "nombre": "leche entera", "cantidad": 1000, "unidad": "ml", "casera": [5, "vaso", "vasos"], "compra": ["leche-entera", 1000] },
+      { "id": "sal-bechamel", "nombre": "sal, para la bechamel", "corto": "sal", "cantidad": 5, "unidad": "g", "casera": [1, "cucharadita", "cucharaditas"], "ajuste": "prueba", "compra": ["sal", 5] },
+      { "id": "nuez-moscada", "nombre": "nuez moscada rallada", "corto": "nuez moscada", "cantidad": 1, "unidad": "g", "casera": [0.5, "cucharadita", "cucharaditas"], "ajuste": "prueba" }
+    ] },
+    { "titulo": "Para montar", "ingredientes": [
+      { "id": "placas", "uno": "placa de canelones", "varios": "placas de canelones", "cantidad": 20, "unidad": "ud", "casera": [1, "paquete", "paquetes"], "compra": ["placas-de-canelones", 20] },
+      { "id": "queso", "nombre": "queso curado rallado", "corto": "queso rallado", "cantidad": 100, "unidad": "g", "casera": [1, "puñado grande", "puñados grandes"], "compra": ["queso-rallado", 100] }
+    ] }
+  ],
+  "alEscalar": {
+    "tiempo": "El guiso y el horno duran casi lo mismo. Con dos fuentes a la vez, 5 minutos más de horno, y cámbialas de altura a la mitad.",
+    "molde": "Una fuente de 35 × 25 cm da para 20 canelones. Para 40, dos fuentes; para 8, una de 20 × 15 cm.",
+    "sabor": "Sal, pimienta y nuez moscada: prueba el relleno y la bechamel por separado antes de montar."
+  },
+  "pasos": [
+    { "titulo": "Dora la carne", "texto": "Corta {lomo}, {ternera} y {pollo} en trozos de 4 cm y sazona con {sal} y {pimienta}. Dóralos en la cazuela con {aceite} a fuego medio-alto, en dos tandas, unos 10 minutos en total.", "punto": "Tostada por fuera. Por dentro aún está cruda: se acaba de hacer en el guiso." },
+    { "titulo": "Haz el sofrito", "texto": "Con la carne dentro, añade {cebolla}, {zanahoria} y {ajo}, picados. Baja a fuego medio-bajo, 15 minutos. Ralla encima {tomate} y sigue 5 minutos.", "cronos": [{ "min": 20, "que": "Sofrito" }], "punto": "La cebolla está dorada y el tomate, oscuro y sin agua." },
+    { "titulo": "Guisa", "texto": "Añade {vino} y deja que hierva 2 minutos. Echa {caldo} y {laurel}, tapa y cuece 45 minutos a fuego suave.", "cronos": [{ "min": 45, "que": "Guisar la carne" }], "punto": "La carne se deshace al apretarla con el tenedor. El pollo, a 74 °C como mínimo." },
+    { "titulo": "Reduce y pica", "texto": "Destapa y sube el fuego hasta que casi no quede líquido. Quita el laurel, espera 15 minutos y pícalo todo junto, carne y verdura.", "cronos": [{ "min": 15, "que": "Templar el relleno" }], "punto": "Pasta fina que se puede moldear con la mano." },
+    { "titulo": "Haz la bechamel", "texto": "Funde {mantequilla} en el cazo, echa {harina} y remueve 2 minutos a fuego medio. Añade {leche} caliente en cuatro veces, batiendo. Cuece 10 minutos a fuego suave y termina con {sal-bechamel} y {nuez-moscada}.", "cronos": [{ "min": 10, "que": "Cocer la bechamel" }], "punto": "Cubre la cuchara y, al pasar el dedo, queda la marca." },
+    { "titulo": "Liga el relleno", "texto": "Mezcla el relleno con unas 6 cucharadas de bechamel. Prueba de sal." },
+    { "titulo": "Cuece la pasta", "texto": "Hierve {placas} en agua con sal el tiempo que diga el paquete; si son precocidas, remójalas como indique. Escúrrelas sobre un paño limpio, sin que se toquen." },
+    { "titulo": "Rellena y monta", "texto": "Pon en cada placa unos 40 g de relleno (2 cucharadas), enrolla y coloca con el cierre hacia abajo, sobre una capa fina de bechamel. Cubre con el resto y reparte {queso}." },
+    { "titulo": "Hornea", "texto": "Con el horno ya a 200 °C, calor arriba y abajo y sin ventilador, de 15 a 20 minutos. Acaba con 3 minutos de grill. Si vienen de la nevera, 35 minutos a 180 °C antes del grill.", "cronos": [{ "min": 15, "que": "Hornear los canelones" }, { "min": 3, "que": "Grill" }], "punto": "La bechamel burbujea por los bordes, el queso está dorado y el centro marca 74 °C." }
+  ],
+  "arreglos": [
+    { "si": "La bechamel tiene grumos", "haz": "Pásala por la batidora y devuélvela al fuego 2 minutos." },
+    { "si": "La bechamel ha espesado demasiado", "haz": "Añade leche caliente de cucharada en cucharada, batiendo." },
+    { "si": "El relleno está seco", "haz": "Añade un par de cucharadas más de bechamel o de caldo." },
+    { "si": "Se dora por arriba y el centro sigue frío", "haz": "Tapa con papel de aluminio y sigue a 180 °C hasta que marque 74 °C." }
+  ],
+  "bebida": { "con": "Cava brut nature, o vino tinto con algo de crianza.", "sin": "Mosto tinto, o agua con gas con piel de naranja." },
+  "consejos": ["Haz una foto de la fuente antes de cubrirla: así sabrás dónde cortar al servir.", "Si dudas entre más o menos cebolla, pon más: es la que deja el relleno jugoso."],
+  "variantes": [
+    { "nombre": "Con el asado que sobró", "texto": "Cambia las tres carnes por 500 g de pollo, pavo o ternera asados, sin huesos. Pícalos con la cebolla del asado y sigue desde el paso 5." },
+    { "nombre": "Con setas", "texto": "Añade al relleno 200 g de setas salteadas y muy escurridas." }
+  ],
+  "conservacion": { "neveraDias": 3, "congeladorMeses": 3, "texto": "Montados y tapados, 3 días en la nevera contando el del guiso. Congelados con la bechamel y sin gratinar, 3 meses: descongélalos en la nevera la noche antes." },
+  "alta": "2026-12-26",
+  "revisada": "2026-12-26"
+}

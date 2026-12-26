@@ -1,0 +1,83 @@
+{
+  "secciones": [
+    { "id": "verdura", "nombre": "Verdura y fruta" },
+    { "id": "carne", "nombre": "Carne" },
+    { "id": "pescado", "nombre": "Pescado" },
+    { "id": "despensa", "nombre": "Despensa, huevos y lácteos" }
+  ],
+  "productos": {
+    "endivia": { "nombre": "endivias", "uno": "endivia", "varios": "endivias", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "endivia", "varios": "endivias" } },
+    "manzana": { "nombre": "manzanas", "uno": "manzana", "varios": "manzanas", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "manzana", "varios": "manzanas" } },
+    "manzana-reineta": { "nombre": "manzanas reineta o golden", "uno": "manzana", "varios": "manzanas", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "manzana reineta o golden", "varios": "manzanas reineta o golden" } },
+    "limon": { "nombre": "limones", "uno": "limón", "varios": "limones", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "limón", "varios": "limones" } },
+    "naranja": { "nombre": "naranjas", "uno": "naranja", "varios": "naranjas", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "naranja", "varios": "naranjas" } },
+    "ajo": { "nombre": "ajos", "uno": "diente", "varios": "dientes", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 10, "uno": "cabeza de ajos", "varios": "cabezas de ajos" } },
+    "cebolla": { "nombre": "cebollas", "seccion": "verdura", "unidad": "g", "venta": { "tam": 250 } },
+    "zanahoria": { "nombre": "zanahorias", "seccion": "verdura", "unidad": "g", "venta": { "tam": 250 } },
+    "patata": { "nombre": "patatas", "seccion": "verdura", "unidad": "g", "venta": { "tam": 500 } },
+    "calabaza": { "nombre": "calabaza", "seccion": "verdura", "unidad": "g", "venta": { "tam": 100 } },
+    "col-de-invierno": { "nombre": "col de invierno", "uno": "col", "varios": "coles", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "col de invierno o rizada, de 1,2 kg", "varios": "coles de invierno o rizadas, de 1,2 kg" } },
+    "pimiento-verde": { "nombre": "pimientos verdes", "uno": "pimiento", "varios": "pimientos", "seccion": "verdura", "unidad": "ud", "venta": { "tam": 1, "uno": "pimiento verde italiano", "varios": "pimientos verdes italianos" } },
+    "tomate-maduro": { "nombre": "tomates maduros", "seccion": "verdura", "unidad": "g", "venta": { "tam": 250 } },
+    "perejil": { "nombre": "perejil fresco", "seccion": "verdura", "unidad": "g", "venta": { "tam": 30, "uno": "manojo pequeño de perejil", "varios": "manojos pequeños de perejil" } },
+    "moixernons": { "nombre": "moixernons secos, también llamados senderuelas", "seccion": "verdura", "unidad": "g", "venta": { "tam": 10 }, "mirar": ["sulfitos"] },
+
+    "lomo-de-cerdo": { "nombre": "cabeza de lomo de cerdo", "seccion": "carne", "unidad": "g", "venta": { "tam": 50 } },
+    "ternera-para-asar": { "nombre": "ternera para asar o guisar", "seccion": "carne", "unidad": "g", "venta": { "tam": 50 } },
+    "ternera-en-filetes": { "nombre": "llata o espaldilla de ternera, en filetes finos", "seccion": "carne", "unidad": "g", "venta": { "tam": 100 } },
+    "contramuslo-de-pollo": { "nombre": "contramuslo de pollo sin hueso ni piel", "seccion": "carne", "unidad": "g", "venta": { "tam": 50 } },
+    "pollo-troceado": { "nombre": "pollo en octavos", "seccion": "carne", "unidad": "g", "venta": { "tam": 100 } },
+    "cansalada": { "nombre": "panceta fresca o cansalada, en lonchas", "seccion": "carne", "unidad": "g", "venta": { "tam": 50 }, "gluten": "mira", "lactosa": "mira", "mirar": ["gluten", "leche", "soja", "sulfitos"] },
+
+    "mejillones": { "nombre": "mejillones con concha", "seccion": "pescado", "unidad": "g", "venta": { "tam": 500 }, "lleva": ["moluscos"], "mirar": ["crustaceos"] },
+    "bacalao-desalado": { "nombre": "lomos de bacalao desalado", "seccion": "pescado", "unidad": "g", "venta": { "tam": 100 }, "lleva": ["pescado"], "mirar": ["sulfitos", "crustaceos", "moluscos"] },
+
+    "huevo": { "nombre": "huevos medianos, talla M", "uno": "huevo", "varios": "huevos", "seccion": "despensa", "unidad": "ud", "venta": { "tam": 6 }, "lleva": ["huevo"] },
+    "leche-entera": { "nombre": "leche entera", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 1000 }, "lleva": ["leche"], "lactosa": "si" },
+    "mantequilla": { "nombre": "mantequilla sin sal", "seccion": "despensa", "unidad": "g", "venta": { "tam": 250 }, "lleva": ["leche"], "lactosa": "si" },
+    "queso-azul": { "nombre": "queso azul", "seccion": "despensa", "unidad": "g", "venta": { "tam": 25 }, "lleva": ["leche"], "lactosa": "si", "gluten": "mira", "mirar": ["gluten", "huevo"] },
+    "queso-crema": { "nombre": "queso crema para untar", "seccion": "despensa", "unidad": "g", "venta": { "tam": 200, "uno": "tarrina de 200 g de queso crema", "varios": "tarrinas de 200 g de queso crema" }, "lleva": ["leche"], "lactosa": "si", "gluten": "mira", "mirar": ["gluten"] },
+    "queso-rallado": { "nombre": "queso curado rallado", "seccion": "despensa", "unidad": "g", "venta": { "tam": 100 }, "lleva": ["leche"], "lactosa": "si", "gluten": "mira", "mirar": ["gluten", "huevo"] },
+    "yogur-natural": { "nombre": "yogur natural", "seccion": "despensa", "unidad": "g", "venta": { "tam": 125, "uno": "yogur natural sin azúcar", "varios": "yogures naturales sin azúcar" }, "lleva": ["leche"], "lactosa": "si" },
+
+    "harina-de-trigo": { "nombre": "harina de trigo", "seccion": "despensa", "unidad": "g", "venta": { "tam": 1000 }, "lleva": ["gluten"], "gluten": "si" },
+    "harina-de-fuerza": { "nombre": "harina de fuerza", "seccion": "despensa", "unidad": "g", "venta": { "tam": 1000 }, "lleva": ["gluten"], "gluten": "si" },
+    "placas-de-canelones": { "nombre": "placas de canelones", "uno": "placa", "varios": "placas", "seccion": "despensa", "unidad": "ud", "venta": { "tam": 20, "uno": "paquete de 20 placas de canelones", "varios": "paquetes de 20 placas de canelones" }, "lleva": ["gluten"], "gluten": "si", "mirar": ["huevo", "soja", "mostaza"] },
+    "levadura-fresca": { "nombre": "levadura fresca de panadería", "seccion": "despensa", "unidad": "g", "venta": { "tam": 25, "uno": "cubito de 25 g de levadura fresca", "varios": "cubitos de 25 g de levadura fresca" } },
+    "azucar": { "nombre": "azúcar blanco", "seccion": "despensa", "unidad": "g", "venta": { "tam": 1000 } },
+    "azucar-moreno": { "nombre": "azúcar moreno", "seccion": "despensa", "unidad": "g", "venta": { "tam": 500 } },
+    "azucar-glas": { "nombre": "azúcar glas", "seccion": "despensa", "unidad": "g", "venta": { "tam": 250 } },
+    "agua-de-azahar": { "nombre": "agua de azahar", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 100, "uno": "botellín de agua de azahar", "varios": "botellines de agua de azahar" } },
+    "fruta-confitada": { "nombre": "fruta confitada variada", "seccion": "despensa", "unidad": "g", "venta": { "tam": 100 }, "mirar": ["sulfitos"] },
+    "turron-blando": { "nombre": "turrón blando de almendra", "seccion": "despensa", "unidad": "g", "venta": { "tam": 250, "uno": "tableta de 250 g de turrón blando de almendra", "varios": "tabletas de 250 g de turrón blando de almendra" }, "lleva": ["frutos-de-cascara", "huevo"], "gluten": "mira", "lactosa": "mira", "mirar": ["gluten", "leche", "soja", "cacahuetes", "sesamo"] },
+
+    "nueces": { "nombre": "nueces peladas", "seccion": "despensa", "unidad": "g", "venta": { "tam": 100 }, "lleva": ["frutos-de-cascara"], "mirar": ["cacahuetes", "sesamo"] },
+    "almendra-tostada": { "nombre": "almendras tostadas sin sal", "seccion": "despensa", "unidad": "g", "venta": { "tam": 100 }, "lleva": ["frutos-de-cascara"], "mirar": ["cacahuetes", "sesamo"] },
+    "almendra-molida": { "nombre": "almendra molida", "seccion": "despensa", "unidad": "g", "venta": { "tam": 150 }, "lleva": ["frutos-de-cascara"], "mirar": ["cacahuetes", "sesamo"] },
+    "pinones": { "nombre": "piñones", "seccion": "despensa", "unidad": "g", "venta": { "tam": 50 }, "mirar": ["frutos-de-cascara", "cacahuetes", "sesamo"] },
+    "ciruelas-pasas": { "nombre": "ciruelas pasas sin hueso", "seccion": "despensa", "unidad": "g", "venta": { "tam": 250 }, "mirar": ["sulfitos"] },
+    "pasas": { "nombre": "pasas sin pepitas", "seccion": "despensa", "unidad": "g", "venta": { "tam": 100 }, "mirar": ["sulfitos", "frutos-de-cascara", "cacahuetes"] },
+
+    "garbanzos-cocidos": { "nombre": "garbanzos cocidos", "seccion": "despensa", "unidad": "g", "venta": { "tam": 400, "uno": "bote de garbanzos cocidos, de 400 g escurridos", "varios": "botes de garbanzos cocidos, de 400 g escurridos" }, "gluten": "mira", "mirar": ["gluten", "sulfitos"] },
+    "judias-cocidas": { "nombre": "judías blancas cocidas", "seccion": "despensa", "unidad": "g", "venta": { "tam": 400, "uno": "bote de judías blancas cocidas, de 400 g escurridos", "varios": "botes de judías blancas cocidas, de 400 g escurridos" }, "gluten": "mira", "mirar": ["gluten", "sulfitos"] },
+    "lentejas-pardinas": { "nombre": "lentejas pardinas", "seccion": "despensa", "unidad": "g", "venta": { "tam": 500 }, "gluten": "mira", "mirar": ["gluten"] },
+    "tomate-triturado": { "nombre": "tomate triturado", "seccion": "despensa", "unidad": "g", "venta": { "tam": 400, "uno": "lata de 400 g de tomate triturado", "varios": "latas de 400 g de tomate triturado" } },
+    "tahini": { "nombre": "tahini, la crema de sésamo", "seccion": "despensa", "unidad": "g", "venta": { "tam": 250, "uno": "bote de tahini, la crema de sésamo", "varios": "botes de tahini, la crema de sésamo" }, "lleva": ["sesamo"], "gluten": "mira", "mirar": ["gluten", "frutos-de-cascara", "cacahuetes"] },
+    "caldo-de-pollo": { "nombre": "caldo de pollo", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 1000 }, "gluten": "mira", "lactosa": "mira", "mirar": ["gluten", "leche", "apio"] },
+    "caldo-de-pescado": { "nombre": "caldo de pescado", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 1000 }, "lleva": ["pescado"], "gluten": "mira", "lactosa": "mira", "mirar": ["gluten", "leche", "apio", "crustaceos", "moluscos"] },
+
+    "vino-blanco": { "nombre": "vino blanco seco", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 750, "uno": "botella de vino blanco seco", "varios": "botellas de vino blanco seco" }, "lleva": ["sulfitos"] },
+    "vino-rancio": { "nombre": "vino rancio", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 750, "uno": "botella de vino rancio o blanco seco", "varios": "botellas de vino rancio o blanco seco" }, "lleva": ["sulfitos"] },
+    "vino-dulce": { "nombre": "vino dulce", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 750, "uno": "botella de vino dulce de moscatel", "varios": "botellas de vino dulce de moscatel" }, "lleva": ["sulfitos"] },
+
+    "aceite-de-oliva": { "nombre": "aceite de oliva virgen extra", "seccion": "despensa", "unidad": "ml", "venta": { "tam": 1000 }, "basico": true },
+    "sal": { "nombre": "sal fina", "seccion": "despensa", "unidad": "g", "venta": { "tam": 1000 }, "basico": true },
+    "pimienta-negra": { "nombre": "pimienta negra", "seccion": "despensa", "unidad": "g", "venta": { "tam": 40, "uno": "bote de pimienta negra", "varios": "botes de pimienta negra" }, "basico": true, "gluten": "mira", "mirar": ["gluten"] },
+    "laurel": { "nombre": "hojas de laurel", "uno": "hoja", "varios": "hojas", "seccion": "despensa", "unidad": "ud", "venta": { "tam": 20, "uno": "bolsita de laurel", "varios": "bolsitas de laurel" } },
+    "pimenton-dulce": { "nombre": "pimentón dulce", "seccion": "despensa", "unidad": "g", "venta": { "tam": 70, "uno": "lata o bote de pimentón dulce", "varios": "latas o botes de pimentón dulce" }, "gluten": "mira", "mirar": ["gluten"] },
+    "comino-molido": { "nombre": "comino molido", "seccion": "despensa", "unidad": "g", "venta": { "tam": 40, "uno": "bote de comino molido", "varios": "botes de comino molido" }, "gluten": "mira", "mirar": ["gluten"] },
+    "canela-molida": { "nombre": "canela molida", "seccion": "despensa", "unidad": "g", "venta": { "tam": 40, "uno": "bote de canela molida", "varios": "botes de canela molida" }, "gluten": "mira", "mirar": ["gluten"] },
+    "canela-en-rama": { "nombre": "canela en rama", "uno": "rama", "varios": "ramas", "seccion": "despensa", "unidad": "ud", "venta": { "tam": 5, "uno": "bote de canela en rama", "varios": "botes de canela en rama" } },
+    "nuez-moscada": { "nombre": "nuez moscada", "seccion": "despensa", "unidad": "g", "venta": { "tam": 40, "uno": "bote de nuez moscada", "varios": "botes de nuez moscada" }, "gluten": "mira", "mirar": ["gluten"] }
+  }
+}
