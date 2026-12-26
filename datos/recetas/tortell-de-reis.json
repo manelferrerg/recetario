@@ -61,7 +61,7 @@
       { "id": "harina", "nombre": "harina de fuerza", "cantidad": 400, "unidad": "g", "casera": [3, "vaso colmado", "vasos colmados"], "caseraAprox": true, "compra": ["harina-de-fuerza", 400] },
       { "id": "leche", "nombre": "leche entera, templada", "corto": "leche templada", "cantidad": 120, "unidad": "ml", "casera": [8, "cucharada", "cucharadas"], "compra": ["leche-entera", 120] },
       { "id": "levadura", "nombre": "levadura fresca de panadería", "corto": "levadura fresca", "cantidad": 20, "unidad": "g", "casera": [0.75, "cubito", "cubitos"], "caseraAprox": true, "compra": ["levadura-fresca", 20] },
-      { "id": "huevo", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "cantidad": 2, "unidad": "ud" },
+      { "id": "huevo", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "cantidad": 2, "unidad": "ud", "batido": 50 },
       { "id": "azucar", "nombre": "azúcar blanco", "corto": "azúcar", "cantidad": 70, "unidad": "g", "casera": [5, "cucharada", "cucharadas"] },
       { "id": "mantequilla", "nombre": "mantequilla sin sal, blanda", "corto": "mantequilla blanda", "cantidad": 70, "unidad": "g", "casera": [5, "cucharada", "cucharadas"] },
       { "id": "azahar", "nombre": "agua de azahar", "cantidad": 20, "unidad": "ml", "casera": [4, "cucharadita", "cucharaditas"], "compra": ["agua-de-azahar", 20] },

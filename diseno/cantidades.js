@@ -44,32 +44,40 @@ export function calcular(ing, f = 1, k = 1) {
   return redondear(x, ing.unidad);
 }
 
+// Menos de un gramo no se puede pesar en casa: es una pizca.
+const esPizca = (ing, f, k = 1) => ing.unidad === 'g' && ing.cantidad * f * razon(k) < 0.75;
+
+// Medida casera de lo que se ve en la lista. Si al redondear se aleja mucho, pasa a una medida más pequeña.
 export function casera(ing, f = 1) {
   if (ing.gramos) {
     const g = f === 1 ? ing.gramos : redondear(ing.gramos * calcular(ing, f) / ing.cantidad, 'g');
     return `unos ${medida(g, 'g')}${calcular(ing, f) > 1 ? ' en total' : ''}`;
   }
   if (!ing.casera) return '';
-  const [n, uno, varios] = ing.casera;
-  let x = n * f;
-  const fina = /cucharadita|vaso|tableta|cubito/.test(uno);
-  if (x < 0.2 && /cucharadita/.test(uno)) return 'una pizca';
-  const paso = x >= 4 ? 1 : fina ? 0.25 : 0.5;
-  x = Math.max(paso, Math.round(x / paso) * paso);
-  const t = quebrado(x);
+  let [n, uno, varios] = ing.casera;
+  let x = n * (esPizca(ing, f) ? f : calcular(ing, f) / ing.cantidad);
+  const redonda = () => { const paso = x >= 4 ? 1 : /cucharadita|vaso|tableta|cubito/.test(uno) ? 0.25 : 0.5; return Math.max(paso, Math.round(x / paso) * paso); };
+  let y = redonda(), antes = '';
+  if (Math.abs(y - x) / x > 0.15 && /^(vaso|cucharada\b)/.test(uno)) {
+    const [k, a, b] = uno.startsWith('vaso') ? [200 / 15, 'cucharada', 'cucharadas'] : [3, uno.replace('cucharada', 'cucharadita'), varios.replace('cucharadas', 'cucharaditas')];
+    if (x * k <= 6) { x *= k; uno = a; varios = b; y = redonda(); } else antes = y < x ? 'algo más de ' : 'algo menos de ';
+  }
+  const t = quebrado(y);
   const de = t === '¼' || t === '¾' ? ' de' : '';
-  return `${ing.caseraAprox ? 'alrededor de ' : ''}${t}${de}${NB}${x <= 1 ? uno : varios}`;
+  return `${antes || (ing.caseraAprox ? 'alrededor de ' : '')}${t}${de}${NB}${y <= 1 ? uno : varios}`;
 }
 
 // Las piezas de una línea de ingredientes.
 export function linea(ing, f = 1) {
-  const n = calcular(ing, f);
+  const n = calcular(ing, f), justo = ing.cantidad * f;
   const pieza = ing.unidad === 'ud';
   return {
-    q: medida(n, ing.unidad),
+    q: esPizca(ing, f) ? 'una pizca' : medida(n, ing.unidad),
     nombre: pieza ? (n === 1 ? ing.uno : ing.varios) : `de ${ing.nombre}`,
     casera: casera(ing, f),
-    nota: ing.nota || ''
+    nota: ing.nota || '',
+    // En las masas y las cremas, medio huevo de más se nota.
+    batido: ing.batido && Math.abs(n - justo) / justo > 0.12 ? `Lo justo son ${medida(redondear(justo * ing.batido, 'g'), 'g')} de huevo batido.` : ''
   };
 }
 
@@ -77,9 +85,10 @@ export function linea(ing, f = 1) {
 export function textoCantidad(ing, f = 1, k = 1, modo = '') {
   const n = calcular(ing, f, k);
   const nombre = ing.unidad === 'ud' ? (n === 1 ? ing.uno : ing.varios) : (ing.corto || ing.nombre);
+  const q = esPizca(ing, f, k) ? 'una pizca' : medida(n, ing.unidad);
   if (modo === 'n') return nombre;
-  if (modo === 'q') return medida(n, ing.unidad);
-  return `${medida(n, ing.unidad)}${ing.unidad === 'ud' ? NB : ' de '}${nombre}`;
+  if (modo === 'q') return q;
+  return `${q}${ing.unidad === 'ud' ? NB : ' de '}${nombre}`;
 }
 
 export const MARCA = /\{(=?)([^}*:]+)(?:\*([\d/.]+))?(?::(n|q))?\}/g;
@@ -143,7 +152,7 @@ export function lineaCompra(prod, unidad, cantidad) {
     : prod.unidad === 'ud' ? `${vendido} ${prod.nombre}`
       : `${medida(vendido, prod.unidad)} de ${prod.nombre}`;
   if (Math.abs(vendido - cantidad) < 1e-6) return { texto, usas: '' };
-  const usado = prod.unidad === 'ud'
+  const usado = cantidad < (prod.unidad === 'ud' ? 0.125 : prod.unidad === 'g' ? 0.75 : 0) ? (prod.unidad === 'g' ? 'una pizca' : 'un poco') : prod.unidad === 'ud'
     ? `${quebrado(cantidad)}${v.uno && v.tam > 1 && prod.uno ? ` ${cantidad <= 1 ? prod.uno : prod.varios}` : ''}`
     : medida(redondear(cantidad, prod.unidad), prod.unidad);
   return { texto, usas: `usas ${usado}` };

@@ -139,7 +139,7 @@ def main():
                     pg.click('.raciones [data-h=mas]' if v < n else '.raciones [data-h=menos]')
                 malas = pg.evaluate("""() => [...document.querySelectorAll('.ings [data-i]')].filter(li => {
                   const q = li.querySelector('.q').textContent, t = JSON.parse(document.querySelector('.f-json').textContent).ingredientes.find(i => i.id === li.dataset.i);
-                  return !/^(½|\\d)/.test(q) || (t.unidad === 'ud' && !/^\\d+$/.test(q.trim()));
+                  return !/^(una pizca$|\\d)/.test(q) || (t.unidad === 'ud' && !/^\\d+$/.test(q.trim()));
                 }).map(li => li.textContent)""")
                 prueba(f'{s}: piezas enteras para {n}', not malas, malas)
                 prueba(f'{s}: aviso al cambiar raciones ({n})', pg.is_visible('.escala') == (n != base))

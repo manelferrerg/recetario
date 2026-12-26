@@ -62,7 +62,7 @@
       { "id": "turron", "nombre": "turrón blando de almendra", "corto": "turrón blando", "cantidad": 150, "unidad": "g", "casera": [0.5, "tableta", "tabletas"], "caseraAprox": true, "compra": ["turron-blando", 150] },
       { "id": "leche", "nombre": "leche entera", "cantidad": 350, "unidad": "ml", "casera": [1.75, "vaso", "vasos"], "compra": ["leche-entera", 350] },
       { "id": "azucar", "nombre": "azúcar blanco", "corto": "azúcar", "cantidad": 40, "unidad": "g", "casera": [3, "cucharada", "cucharadas"] },
-      { "id": "huevo", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "cantidad": 4, "unidad": "ud" }
+      { "id": "huevo", "uno": "huevo mediano (M)", "varios": "huevos medianos (M)", "cantidad": 4, "unidad": "ud", "batido": 50 }
     ] }
   ],
   "alEscalar": {

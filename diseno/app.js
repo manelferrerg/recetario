@@ -15,6 +15,8 @@ const receta = Object.fromEntries(R.recetas.map((r) => [r.slug, r]));
 const esIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const desdeIcono = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
 const may = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+// Nombre de un producto sin la aclaración que va detrás de la coma.
+const breve = (p) => R.productos[p].nombre.split(',')[0];
 const lg = (r) => (r.idioma ? ` lang="${r.idioma}"` : '');
 
 /* ---- Memoria del móvil ---- */
@@ -283,8 +285,9 @@ function ponerRaciones(art, n) {
     $('.nom', li).textContent = l.nombre + (l.nota ? `, ${l.nota}` : '');
     const s = $('small', li);
     if (s) s.textContent = l.casera ? `(${l.casera})` : '';
-    const p = $('.prueba', li);
+    const p = $('.prueba', li), h = $('.batido', li);
     if (p) p.hidden = f <= 1;
+    if (h) { h.textContent = l.batido; h.hidden = !l.batido; }
   });
   $$('.q[data-t]', art).forEach((q) => { q.textContent = textoCantidad(por[q.dataset.t], f, q.dataset.k || 1, q.dataset.m || ''); });
   $$('.q[data-por]', art).forEach((q) => { q.textContent = Math.round(q.dataset.por * n); });
@@ -377,12 +380,12 @@ function verTengo() {
   });
   const ya = puntuadas.filter((x) => !x.faltan.length);
   const poco = puntuadas.filter((x) => x.faltan.length && x.faltan.length <= 4 && x.tiene).sort((a, b) => a.faltan.length - b.faltan.length || b.tiene - a.tiene);
-  const falta = (x) => `<span class="fila-nota">Te falta: ${x.faltan.map((p) => esc(R.productos[p].nombre)).join(', ')}</span>`;
+  const falta = (x) => `<span class="fila-nota">Te falta: ${x.faltan.map((p) => esc(breve(p))).join(', ')}</span>`;
   cuerpo.innerHTML = '<p>Toca lo que tienes. La sal, el aceite y lo que hayas marcado con la casita ya cuentan.</p>'
     + (ya.length ? `<div><h3 class="tit">Puedes hacerlo ya</h3><ul class="filas" style="margin-top:8px">${ya.map((x) => fila(x.r, BASE, tiempo)).join('')}</ul></div>` : '')
     + (poco.length ? `<div><h3 class="tit">Te falta poco</h3><ul class="filas" style="margin-top:8px">${poco.map((x) => fila(x.r, BASE, tiempo, falta(x))).join('')}</ul></div>` : '')
     + (!ya.length && !poco.length ? `<p class="vacio">${tengo.size ? 'Con eso aún no sale ninguna. Marca algo más.' : 'Aún no has marcado nada.'}</p>` : '')
-    + R.secciones.map((s) => { const e = elegibles.filter((p) => seccionDe(p) === s.id).sort((a, b) => R.productos[a].nombre.localeCompare(R.productos[b].nombre, 'es')); return e.length ? `<div><h3 class="tit" style="margin-bottom:8px">${s.nombre}</h3><div class="chips">${e.map((p) => `<button type="button" class="chip" data-tengo="${p}" aria-pressed="${tengo.has(p)}">${esc(may(R.productos[p].nombre))}</button>`).join('')}</div></div>` : ''; }).join('')
+    + R.secciones.map((s) => { const e = elegibles.filter((p) => seccionDe(p) === s.id).sort((a, b) => R.productos[a].nombre.localeCompare(R.productos[b].nombre, 'es')); return e.length ? `<div><h3 class="tit" style="margin-bottom:8px">${s.nombre}</h3><div class="chips">${e.map((p) => `<button type="button" class="chip" data-tengo="${p}" aria-pressed="${tengo.has(p)}">${esc(may(breve(p)))}</button>`).join('')}</div></div>` : ''; }).join('')
     + (tengo.size ? '<div class="fila-boton"><button type="button" class="btn" data-h="tengo-nada">Desmarcar todo</button></div>' : '');
   cuerpo.scrollTop = y;
   pintarFavoritas();
@@ -680,7 +683,7 @@ document.addEventListener('click', (e) => {
     siempre.has(p) ? siempre.delete(p) : siempre.add(p);
     mem.guardar('siempre', [...siempre]);
     if (art) pintarCompraFicha(art); else verCompra();
-    avisar(`${may(R.productos[p].nombre)}: ${siempre.has(p) ? 'ya no sale' : 'vuelve a salir'} en la lista`);
+    avisar(`${may(breve(p))}: ${siempre.has(p) ? 'ya no sale' : 'vuelve a salir'} en la lista`);
     return;
   }
   if (b.dataset.tengo) { const p = b.dataset.tengo; tengo.has(p) ? tengo.delete(p) : tengo.add(p); mem.guardar('tengo', [...tengo]); verTengo(); return; }

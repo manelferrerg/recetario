@@ -1,7 +1,7 @@
 // Funciona sin conexión y se pone al día sola. Generado a partir de herramientas/plantilla-sw.js.
-const VERSION = "2026-12-26-02c654d6";
+const VERSION = "2026-12-26-b6d56abe";
 const BASE = "/recetario/";
-const LISTA = ["/recetario/","/recetario/sin-conexion.html","/recetario/web/estilo.css?v=2026-12-26-02c654d6","/recetario/web/indice.js?v=2026-12-26-02c654d6","/recetario/web/recetario.js?v=2026-12-26-02c654d6","/recetario/web/pdf.js?v=2026-12-26-02c654d6","/recetario/web/fuentes/titulos.woff2","/recetario/web/fuentes/texto.woff2","/recetario/iconos/icono-180.png","/recetario/iconos/icono.svg","/recetario/manifest.webmanifest"];
+const LISTA = ["/recetario/","/recetario/sin-conexion.html","/recetario/web/estilo.css?v=2026-12-26-b6d56abe","/recetario/web/indice.js?v=2026-12-26-b6d56abe","/recetario/web/recetario.js?v=2026-12-26-b6d56abe","/recetario/web/pdf.js?v=2026-12-26-b6d56abe","/recetario/web/fuentes/titulos.woff2","/recetario/web/fuentes/texto.woff2","/recetario/iconos/icono-180.png","/recetario/iconos/icono.svg","/recetario/manifest.webmanifest"];
 const MINIS = ["/recetario/imagenes/bacalla-a-la-llauna-mini.jpg","/recetario/imagenes/canelons-de-sant-esteve-mini.jpg","/recetario/imagenes/endivias-con-queso-azul-mini.jpg","/recetario/imagenes/flan-de-turron-mini.jpg","/recetario/imagenes/fricando-amb-bolets-mini.jpg","/recetario/imagenes/hummus-de-calabaza-mini.jpg","/recetario/imagenes/lentejas-estofadas-mini.jpg","/recetario/imagenes/manzanas-al-horno-mini.jpg","/recetario/imagenes/mejillones-al-vapor-mini.jpg","/recetario/imagenes/pollastre-amb-prunes-i-pinyons-mini.jpg","/recetario/imagenes/tortell-de-reis-mini.jpg","/recetario/imagenes/trinxat-de-la-cerdanya-mini.jpg"];
 const NUCLEO = `recetario-${VERSION}`;
 const VISTO = 'recetario-visto';

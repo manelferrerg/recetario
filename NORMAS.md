@@ -183,7 +183,7 @@ Lo más rápido es copiar un archivo parecido. El nombre del archivo es el campo
 | `otrosNombres`, `sinContrastar` | Otras maneras de llamarlo, para el buscador; datos sin contrastar |
 | `alta`, `revisada` | Fechas «AAAA-MM-DD» |
 
-Cada ingrediente lleva `id`, `cantidad`, `unidad` (`g`, `ml` o `ud`) y `nombre`, o `uno` y `varios` si va por piezas. Además, si hacen falta: `corto` (cómo se llama dentro de los pasos), `casera` (`[cuántas, "cucharada", "cucharadas"]`), `gramos` (peso orientativo de las piezas), `nota`, `ajuste: "prueba"` (no crece en proporción), `opcional`, y `compra`: `null` si no se compra, o `[producto, cantidad, unidad]` si se compra de otra manera.
+Cada ingrediente lleva `id`, `cantidad`, `unidad` (`g`, `ml` o `ud`) y `nombre`, o `uno` y `varios` si va por piezas. Además, si hacen falta: `corto` (cómo se llama dentro de los pasos), `casera` (`[cuántas, "cucharada", "cucharadas"]`), `gramos` (peso orientativo de las piezas), `batido` (gramos de un huevo sin cáscara, para avisar cuando no sale entero), `nota`, `ajuste: "prueba"` (no crece en proporción), `opcional`, y `compra`: `null` si no se compra, o `[producto, cantidad, unidad]` si se compra de otra manera.
 
 En los pasos no se escriben las cantidades a mano, porque cambian con las raciones:
 
@@ -200,7 +200,8 @@ Entre todos los pasos tiene que gastarse el total de cada ingrediente. El genera
 ## Redondeos
 - Gramos: de 1 en 1 hasta 20, de 5 en 5 hasta 100, de 10 en 10 hasta 1 kg y de 50 en 50 desde ahí. Mililitros: igual, pero de 1 en 1 solo hasta 10.
 - Huevos y piezas: enteros, y como mínimo uno.
-- Medida casera: cucharadas, de media en media; cucharaditas y vasos, de cuarto en cuarto; a partir de 4, enteras. Vaso, 200 ml; cucharada, 15 ml; cucharadita, 5 ml.
+- Menos de un gramo: «una pizca».
+- Medida casera: cucharadas, de media en media; cucharaditas y vasos, de cuarto en cuarto; a partir de 4, enteras. Si al redondear se aleja más de un 15 %, pasa a una medida más pequeña. Vaso, 200 ml; cucharada, 15 ml; cucharadita, 5 ml.
 - Compra: hacia arriba, hasta lo que se vende, y se dice cuánto se usa.
 
 ## Imágenes

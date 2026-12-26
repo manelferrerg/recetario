@@ -163,7 +163,7 @@ const mandoRaciones = (r) => `<div class="raciones" role="group" aria-label="Rac
 
 const parteIngredientes = (p) => `<div class="ings-parte">${p.titulo ? `<h3>${esc(p.titulo)}</h3>` : ''}<ul class="ings">${p.ingredientes.map((i) => {
   const l = linea(i, 1);
-  return `<li data-i="${i.id}"><span class="q">${l.q}</span><span><span class="nom">${esc(l.nombre + (l.nota ? `, ${l.nota}` : ''))}</span>${i.opcional ? ' <em>opcional</em>' : ''}${l.casera ? `<small>(${esc(l.casera)})</small>` : ''}${i.ajuste === 'prueba' ? '<span class="prueba" hidden>Empieza con menos y prueba: no crece en proporción.</span>' : ''}</span></li>`;
+  return `<li data-i="${i.id}"><span class="q">${l.q}</span><span><span class="nom">${esc(l.nombre + (l.nota ? `, ${l.nota}` : ''))}</span>${i.opcional ? ' <em>opcional</em>' : ''}${l.casera ? `<small>(${esc(l.casera)})</small>` : ''}${i.ajuste === 'prueba' ? '<span class="prueba" hidden>Empieza con menos y prueba: no crece en proporción.</span>' : ''}${i.batido ? '<span class="batido" hidden></span>' : ''}</span></li>`;
 }).join('')}</ul></div>`;
 
 const unidad1 = (u) => ({ personas: 'persona', raciones: 'ración', flanes: 'flan' })[u] || u.replace(/s$/, '');
@@ -178,7 +178,7 @@ function ficha(r, { enPagina = false } = {}) {
   const T = enPagina ? 'h1' : 'h2';
   const datos = {
     slug: r.slug, nombre: r.nombre, ...(r.idioma && { idioma: r.idioma }), base: r.raciones.base, unidad: r.raciones.unidad, unidad1: unidad1(r.raciones.unidad),
-    ingredientes: r.ings.map(({ id, nombre, corto, uno, varios, cantidad, unidad, casera, caseraAprox, gramos, nota, compra: c }) => ({ id, nombre, corto, uno, varios, cantidad, unidad, casera, caseraAprox, gramos, nota, ...(c !== undefined && { compra: c }) }))
+    ingredientes: r.ings.map(({ id, nombre, corto, uno, varios, cantidad, unidad, casera, caseraAprox, gramos, batido, nota, compra: c }) => ({ id, nombre, corto, uno, varios, cantidad, unidad, casera, caseraAprox, gramos, batido, nota, ...(c !== undefined && { compra: c }) }))
   };
   return `<article class="ficha" data-slug="${r.slug}" data-cat="${r.categoria}">
 <figure class="f-img"><img src="${BASE}imagenes/${r.slug}.jpg" width="1200" height="800" alt="${esc(r.imagen.alt)}" decoding="async"></figure>
@@ -270,7 +270,7 @@ salida['index.html'] = cabeza({
 <section class="ala izq" aria-label="Hoy"><div id="aviso-cocina"></div><div class="hoy" id="hoy"><p class="hoy-consejo">Preparando el plato de hoy…</p></div></section>
 <div class="cuerpo-central" aria-hidden="true"></div>
 <section class="ala der" aria-label="Recetas">
-<form class="busca" role="search"><label class="busca-caja"><span class="solo-lector">Buscar</span>${ic('buscar')}<input type="search" id="q" placeholder="Buscar receta" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"></label><button type="button" class="btn" data-h="filtros" aria-expanded="false" aria-controls="filtros">${ic('filtro')}Filtros<span class="cifra" id="n-filtros"></span></button></form>
+<form class="busca" role="search"><label class="busca-caja"><span class="solo-lector">Buscar</span>${ic('buscar')}<input type="search" id="q" placeholder="Buscar" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"></label><button type="button" class="btn" data-h="filtros" aria-expanded="false" aria-controls="filtros">${ic('filtro')}Filtros<span class="cifra" id="n-filtros"></span></button></form>
 <div class="filtros" id="filtros" hidden>
 <select class="filtro" data-sel="tiempo" aria-label="Tiempo"><option value="">Tiempo</option><option value="30">Hasta 30 min</option><option value="60">Hasta 1 hora</option><option value="120">Hasta 2 horas</option></select>
 <select class="filtro" data-sel="dificultad" aria-label="Dificultad"><option value="">Dificultad</option><option value="facil">Fácil</option><option value="media">Media</option><option value="dificil">Difícil</option></select>

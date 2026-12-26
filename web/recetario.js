@@ -82,32 +82,40 @@ function calcular(ing, f = 1, k = 1) {
   return redondear(x, ing.unidad);
 }
 
+// Menos de un gramo no se puede pesar en casa: es una pizca.
+const esPizca = (ing, f, k = 1) => ing.unidad === 'g' && ing.cantidad * f * razon(k) < 0.75;
+
+// Medida casera de lo que se ve en la lista. Si al redondear se aleja mucho, pasa a una medida más pequeña.
 function casera(ing, f = 1) {
   if (ing.gramos) {
     const g = f === 1 ? ing.gramos : redondear(ing.gramos * calcular(ing, f) / ing.cantidad, 'g');
     return `unos ${medida(g, 'g')}${calcular(ing, f) > 1 ? ' en total' : ''}`;
   }
   if (!ing.casera) return '';
-  const [n, uno, varios] = ing.casera;
-  let x = n * f;
-  const fina = /cucharadita|vaso|tableta|cubito/.test(uno);
-  if (x < 0.2 && /cucharadita/.test(uno)) return 'una pizca';
-  const paso = x >= 4 ? 1 : fina ? 0.25 : 0.5;
-  x = Math.max(paso, Math.round(x / paso) * paso);
-  const t = quebrado(x);
+  let [n, uno, varios] = ing.casera;
+  let x = n * (esPizca(ing, f) ? f : calcular(ing, f) / ing.cantidad);
+  const redonda = () => { const paso = x >= 4 ? 1 : /cucharadita|vaso|tableta|cubito/.test(uno) ? 0.25 : 0.5; return Math.max(paso, Math.round(x / paso) * paso); };
+  let y = redonda(), antes = '';
+  if (Math.abs(y - x) / x > 0.15 && /^(vaso|cucharada\b)/.test(uno)) {
+    const [k, a, b] = uno.startsWith('vaso') ? [200 / 15, 'cucharada', 'cucharadas'] : [3, uno.replace('cucharada', 'cucharadita'), varios.replace('cucharadas', 'cucharaditas')];
+    if (x * k <= 6) { x *= k; uno = a; varios = b; y = redonda(); } else antes = y < x ? 'algo más de ' : 'algo menos de ';
+  }
+  const t = quebrado(y);
   const de = t === '¼' || t === '¾' ? ' de' : '';
-  return `${ing.caseraAprox ? 'alrededor de ' : ''}${t}${de}${NB}${x <= 1 ? uno : varios}`;
+  return `${antes || (ing.caseraAprox ? 'alrededor de ' : '')}${t}${de}${NB}${y <= 1 ? uno : varios}`;
 }
 
 // Las piezas de una línea de ingredientes.
 function linea(ing, f = 1) {
-  const n = calcular(ing, f);
+  const n = calcular(ing, f), justo = ing.cantidad * f;
   const pieza = ing.unidad === 'ud';
   return {
-    q: medida(n, ing.unidad),
+    q: esPizca(ing, f) ? 'una pizca' : medida(n, ing.unidad),
     nombre: pieza ? (n === 1 ? ing.uno : ing.varios) : `de ${ing.nombre}`,
     casera: casera(ing, f),
-    nota: ing.nota || ''
+    nota: ing.nota || '',
+    // En las masas y las cremas, medio huevo de más se nota.
+    batido: ing.batido && Math.abs(n - justo) / justo > 0.12 ? `Lo justo son ${medida(redondear(justo * ing.batido, 'g'), 'g')} de huevo batido.` : ''
   };
 }
 
@@ -115,9 +123,10 @@ function linea(ing, f = 1) {
 function textoCantidad(ing, f = 1, k = 1, modo = '') {
   const n = calcular(ing, f, k);
   const nombre = ing.unidad === 'ud' ? (n === 1 ? ing.uno : ing.varios) : (ing.corto || ing.nombre);
+  const q = esPizca(ing, f, k) ? 'una pizca' : medida(n, ing.unidad);
   if (modo === 'n') return nombre;
-  if (modo === 'q') return medida(n, ing.unidad);
-  return `${medida(n, ing.unidad)}${ing.unidad === 'ud' ? NB : ' de '}${nombre}`;
+  if (modo === 'q') return q;
+  return `${q}${ing.unidad === 'ud' ? NB : ' de '}${nombre}`;
 }
 
 const MARCA = /\{(=?)([^}*:]+)(?:\*([\d/.]+))?(?::(n|q))?\}/g;
@@ -181,7 +190,7 @@ function lineaCompra(prod, unidad, cantidad) {
     : prod.unidad === 'ud' ? `${vendido} ${prod.nombre}`
       : `${medida(vendido, prod.unidad)} de ${prod.nombre}`;
   if (Math.abs(vendido - cantidad) < 1e-6) return { texto, usas: '' };
-  const usado = prod.unidad === 'ud'
+  const usado = cantidad < (prod.unidad === 'ud' ? 0.125 : prod.unidad === 'g' ? 0.75 : 0) ? (prod.unidad === 'g' ? 'una pizca' : 'un poco') : prod.unidad === 'ud'
     ? `${quebrado(cantidad)}${v.uno && v.tam > 1 && prod.uno ? ` ${cantidad <= 1 ? prod.uno : prod.varios}` : ''}`
     : medida(redondear(cantidad, prod.unidad), prod.unidad);
   return { texto, usas: `usas ${usado}` };
@@ -256,6 +265,8 @@ const receta = Object.fromEntries(R.recetas.map((r) => [r.slug, r]));
 const esIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const desdeIcono = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
 const may = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+// Nombre de un producto sin la aclaración que va detrás de la coma.
+const breve = (p) => R.productos[p].nombre.split(',')[0];
 const lg = (r) => (r.idioma ? ` lang="${r.idioma}"` : '');
 
 /* ---- Memoria del móvil ---- */
@@ -524,8 +535,9 @@ function ponerRaciones(art, n) {
     $('.nom', li).textContent = l.nombre + (l.nota ? `, ${l.nota}` : '');
     const s = $('small', li);
     if (s) s.textContent = l.casera ? `(${l.casera})` : '';
-    const p = $('.prueba', li);
+    const p = $('.prueba', li), h = $('.batido', li);
     if (p) p.hidden = f <= 1;
+    if (h) { h.textContent = l.batido; h.hidden = !l.batido; }
   });
   $$('.q[data-t]', art).forEach((q) => { q.textContent = textoCantidad(por[q.dataset.t], f, q.dataset.k || 1, q.dataset.m || ''); });
   $$('.q[data-por]', art).forEach((q) => { q.textContent = Math.round(q.dataset.por * n); });
@@ -618,12 +630,12 @@ function verTengo() {
   });
   const ya = puntuadas.filter((x) => !x.faltan.length);
   const poco = puntuadas.filter((x) => x.faltan.length && x.faltan.length <= 4 && x.tiene).sort((a, b) => a.faltan.length - b.faltan.length || b.tiene - a.tiene);
-  const falta = (x) => `<span class="fila-nota">Te falta: ${x.faltan.map((p) => esc(R.productos[p].nombre)).join(', ')}</span>`;
+  const falta = (x) => `<span class="fila-nota">Te falta: ${x.faltan.map((p) => esc(breve(p))).join(', ')}</span>`;
   cuerpo.innerHTML = '<p>Toca lo que tienes. La sal, el aceite y lo que hayas marcado con la casita ya cuentan.</p>'
     + (ya.length ? `<div><h3 class="tit">Puedes hacerlo ya</h3><ul class="filas" style="margin-top:8px">${ya.map((x) => fila(x.r, BASE, tiempo)).join('')}</ul></div>` : '')
     + (poco.length ? `<div><h3 class="tit">Te falta poco</h3><ul class="filas" style="margin-top:8px">${poco.map((x) => fila(x.r, BASE, tiempo, falta(x))).join('')}</ul></div>` : '')
     + (!ya.length && !poco.length ? `<p class="vacio">${tengo.size ? 'Con eso aún no sale ninguna. Marca algo más.' : 'Aún no has marcado nada.'}</p>` : '')
-    + R.secciones.map((s) => { const e = elegibles.filter((p) => seccionDe(p) === s.id).sort((a, b) => R.productos[a].nombre.localeCompare(R.productos[b].nombre, 'es')); return e.length ? `<div><h3 class="tit" style="margin-bottom:8px">${s.nombre}</h3><div class="chips">${e.map((p) => `<button type="button" class="chip" data-tengo="${p}" aria-pressed="${tengo.has(p)}">${esc(may(R.productos[p].nombre))}</button>`).join('')}</div></div>` : ''; }).join('')
+    + R.secciones.map((s) => { const e = elegibles.filter((p) => seccionDe(p) === s.id).sort((a, b) => R.productos[a].nombre.localeCompare(R.productos[b].nombre, 'es')); return e.length ? `<div><h3 class="tit" style="margin-bottom:8px">${s.nombre}</h3><div class="chips">${e.map((p) => `<button type="button" class="chip" data-tengo="${p}" aria-pressed="${tengo.has(p)}">${esc(may(breve(p)))}</button>`).join('')}</div></div>` : ''; }).join('')
     + (tengo.size ? '<div class="fila-boton"><button type="button" class="btn" data-h="tengo-nada">Desmarcar todo</button></div>' : '');
   cuerpo.scrollTop = y;
   pintarFavoritas();
@@ -921,7 +933,7 @@ document.addEventListener('click', (e) => {
     siempre.has(p) ? siempre.delete(p) : siempre.add(p);
     mem.guardar('siempre', [...siempre]);
     if (art) pintarCompraFicha(art); else verCompra();
-    avisar(`${may(R.productos[p].nombre)}: ${siempre.has(p) ? 'ya no sale' : 'vuelve a salir'} en la lista`);
+    avisar(`${may(breve(p))}: ${siempre.has(p) ? 'ya no sale' : 'vuelve a salir'} en la lista`);
     return;
   }
   if (b.dataset.tengo) { const p = b.dataset.tengo; tengo.has(p) ? tengo.delete(p) : tengo.add(p); mem.guardar('tengo', [...tengo]); verTengo(); return; }

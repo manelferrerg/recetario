@@ -187,7 +187,7 @@ dialog.ventana::backdrop{background:var(--velo)}
 .f-sec>h2 .i{color:var(--vio)}
 .f-sec h3{font:600 1.06rem/1.3 Texto,system-ui,sans-serif;margin:18px 0 8px}
 .f-sec h3:first-of-type{margin-top:0}
-.f-sec>ul+h3,.f-sec>dl+h3,.f-sec .ings-parte+.ings-parte,.f-sec .c-sec+.c-sec{margin-top:22px}
+.f-sec>.puntos+h3,.f-sec>.dl+h3,.f-sec .ings-parte+.ings-parte,.f-sec .c-sec+.c-sec{margin-top:22px}
 .raciones{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--wing);border-radius:18px;padding:10px 12px}
 .raciones .paso{width:54px;height:54px;border-radius:15px;background:var(--mag);color:#fff;display:grid;place-items:center;flex:none}
 .raciones .paso .i{width:1.6em;height:1.6em;stroke-width:2.4}
@@ -217,7 +217,7 @@ dialog.ventana::backdrop{background:var(--velo)}
 .ings li:last-child{border-bottom:0}
 .ings .q{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ings small{color:var(--soft);font-size:.95em;display:block}
-.ings .prueba{color:var(--mid);font-size:.92em;display:block}
+.ings .prueba,.ings .batido{color:var(--mid);font-size:.92em;display:block}.ings [hidden]{display:none}
 .escala{margin-top:12px}
 .horno{display:flex;gap:11px;align-items:flex-start;margin-bottom:12px}
 .horno .i{color:var(--mid)}
